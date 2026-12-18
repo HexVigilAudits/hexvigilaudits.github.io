@@ -1,0 +1,35 @@
+<!doctype html><html lang="en-CA"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Niagara · Fence enquiry prototype</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#1d332e;font:16px/1.55 system-ui}header,main,footer{width:min(1110px,92%);margin:auto}header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid #ced4cd}header b{letter-spacing:.13em}main{display:grid;grid-template-columns:1.15fr 1fr;gap:5%;align-items:start;padding:46px 0}h1,h2,p{margin:0 0 16px}h1{font:normal clamp(40px,5vw,65px)/1.06 Georgia;letter-spacing:-.04em}h2{font-size:24px;letter-spacing:-.03em}small{font-size:14px;color:#465a51}section{padding:10px 0}svg{width:100%;border-radius:18px;display:block;margin:20px 0 8px}form{background:white;border:1px solid #d6ded6;border-radius:20px;padding:clamp(18px,3vw,35px);box-shadow:0 10px 30px #26382f0b}label{display:block;font-weight:650;margin:12px 0 5px}button,select,input{border-radius:8px;padding:12px;font:inherit;width:100%;color:inherit;background:#fcfcfa;border:1px solid #788880}button,select{cursor:pointer}button{background:#165340;color:white;border:none;margin:16px 0 0;font-weight:650}button:hover{background:#0a382c}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #c16512;outline-offset:3px}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.split>*{min-width:0}output{display:block;padding:15px 0;border-bottom:1px solid #d6ded6}strong,a{color:#165340}#error{color:#a02b18;font-weight:bold}footer{border-top:1px solid #ced4cd;padding:20px 0;font-size:14px}#preview{padding:20px;background:#e9f3e9;border-radius:12px} @media(max-width:760px){main{display:block;padding:16px 0 25px}section svg{max-height:195px;background:#e4efee}section p{margin-bottom:5px}h1{font-size:38px}form{margin-top:12px}}
+</style>
+<header><b>NIAGARA &nbsp; / &nbsp; OUTDOORS</b><small>Independent design concept · Demo only</small></header>
+<main><section><h1>Vinyl fencing in <span id=town>Fort Erie</span></h1><p>Start with a style and a rough measurement. You can check the details before requesting a site visit.</p>
+<svg viewBox="0 0 600 325" role=img aria-label="Illustrated fence preview"><defs><linearGradient id=sky x2="0" y2="1"><stop stop-color="#badde3"/><stop offset="1" stop-color="#f9e7c5"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H600V325H0Z"/><circle cx="478" cy="72" r="41" fill="#fff2c6"/><path fill="#799988" d="M0 149Q186 63 340 121T600 92V310H0Z"/><path fill="#324f43" d="M0 160L47 35L89 151L116 74L163 172L207 104L291 160L346 54L399 168L473 97L532 148L572 24L600 98V300H0Z"/><path fill="#92ad66" d="M0 210H600V325H0Z"/><path fill="#718e49" d="M0 251L600 247V301L0 271Z"/><g id=art></g></svg>
+<small id=caption>Illustration only</small></section>
+<form id=plan novalidate><div id=fields><h2>Plan your fence</h2>
+<label for=city>Project area</label><select id=city><option>Fort Erie</option><option>St. Catharines</option><option>Welland</option><option>Grimsby</option><option>Other Niagara area</option></select>
+<label for=kind>Fence style</label><select id=kind><option>Full privacy</option><option>Open picket</option></select>
+<div class=split><div><label for=lengthFt>Length (ft)</label><input id=lengthFt type=number min=1 step=1 inputmode=numeric placeholder="e.g. 80" aria-describedby=error></div><div><label for=gates>Gates</label><select id=gates><option>0</option><option>1</option><option>2</option><option>3</option></select></div></div>
+<div id=error role=alert></div><output id=summary></output><button type=submit>Review request →</button><small>No contact details needed for this demo.</small></div>
+<div hidden id=review><h2 tabindex=-1 id=titleR>Check your request</h2><p id=preview></p><p>In a live form, the next step would collect contact details and route this request to the installation team.</p><strong>Preview only. Nothing has been sent.</strong><button type=button id=edit>← Edit details</button></div></form></main>
+<footer>AI-assisted prototype by <a href="https://ahmadkhan4544.github.io/">Ahmad Ullah</a>. Sample options and illustration only. No pricing or service availability is implied.</footer>
+<script>
+const $=id=>document.getElementById(id),ft=$('lengthFt'),rect=(x,y,w,h,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'"/>';
+function update(){
+const open=$('kind').value==='Open picket',a=$('city').value,g=$('gates').value;
+$('town').textContent=a==='Other Niagara area'?'Niagara':a;
+$('caption').textContent=$('kind').value+' · Illustrative style preview';
+let html='',y=open?154:102;
+for(let i=0;i<30;i++){let x=10+i*20;html+=rect(x,y,open?12:20,245-y,'#fdfbf4')+rect(x,y,2,245-y,'#d5dcd8')}
+for(let v of [y+10,220])html+=rect(0,v,600,16,'#e0e5de')+rect(0,v,600,3,'#fff');
+for(let x of [8,195,382,569])html+=rect(x,y-13,23,266-y,'#fffefa')+rect(x+18,y-13,5,266-y,'#bccbc7')+rect(x-3,y-18,29,8,'#fff');
+$('art').innerHTML=html;
+$('summary').textContent=[a,$('kind').value,ft.value&&ft.validity.valid?ft.value+' ft':'Length pending',g+' gate'+(g==='1'?'':'s')].join(' · ');
+if(ft.value&&ft.validity.valid){$('error').textContent='';ft.removeAttribute('aria-invalid')}
+}
+$('plan').oninput=update;$('plan').onchange=update;
+$('plan').onsubmit=e=>{e.preventDefault();update();if(!ft.value||!ft.validity.valid){$('error').textContent='Enter a positive whole number of feet.';ft.setAttribute('aria-invalid','true');ft.focus();return}
+$('preview').textContent=$('summary').textContent;$('fields').hidden=true;$('review').hidden=false;$('titleR').focus()};
+$('edit').onclick=()=>{$('fields').hidden=false;$('review').hidden=true;ft.focus()};update()
+</script></html>
