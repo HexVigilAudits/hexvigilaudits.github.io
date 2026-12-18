@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signal Lab · Ahmad Ullah</title><style>*{box-sizing:border-box}body{background:#0d171c;color:#eff5f4;margin:auto;width:min(94%,1180px);font:16px/1.55 system-ui}header,footer,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}header,footer{padding:24px 0;border-bottom:1px solid #304047}footer{color:#acbec6;font-size:14px;margin:30px 0;border-top:1px solid #304047}a{color:var(--a);text-underline-offset:5px}small,label,th{font:12px/1.6 monospace;letter-spacing:.07em;color:#b6c9cf;text-transform:uppercase}h1{font-size:clamp(38px,6vw,75px);line-height:1.05;letter-spacing:-.06em;margin:38px 0 14px}h2{font-size:21px;letter-spacing:-.03em;margin:0 0 16px}p{color:#b6c9cf;max-width:78ch;margin:12px 0 24px}.grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin:20px 0}section,article{min-width:0;padding:24px;background:#14242c;border:1px solid #30454e;border-radius:18px}article{background:#101f26}button,select{font:600 15px system-ui;background:#263e48;color:white;padding:13px 17px;border:0;border-radius:9px;cursor:pointer}button:hover{outline:1px solid var(--a)}button.on,.primary{background:var(--a);color:#102023}button:disabled{opacity:.45;cursor:default}label{display:block;margin:17px 0}input{width:100%;accent-color:var(--a);margin:10px 0}output{float:right;color:var(--a);font-size:15px}b{display:block;font-size:clamp(20px,3vw,32px);letter-spacing:-.04em;font-weight:550;font-variant-numeric:tabular-nums}.accent{color:var(--a)}.neg{color:#ffa798}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.scroll{overflow:auto;max-height:330px}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap;font:14px monospace}td,th{padding:13px 15px 13px 0;border-bottom:1px solid #30454e}svg{display:block;width:100%}summary{cursor:pointer;color:var(--a)}.bar{display:flex;background:#344650;height:14px;border-radius:8px;overflow:hidden;margin:16px 0}.bar i{background:var(--a)}.bar u{background:#f8b376}li{padding:8px 0;color:#c6d6db}strong{color:var(--a)}@media(max-width:760px){.grid{grid-template-columns:1fr}section,article{padding:16px}small,label,th{font-size:11px}.metrics{gap:5px}b{font-size:18px}header small{max-width:52%}button{padding:11px;font-size:14px}}</style><body style="--a:#bef587"><header><a href="./">← Ahmad Ullah</a><small>Independent demo / Paper trading</small></header><main><h1>Signal Lab</h1><p>Explore two automation rules on synthetic markets. Change the assumptions to recalculate every simulated order. No live prices, exchange access or performance claims.</p><nav class="row"><div><button id="ema">EMA crossover</button> <button id="arb">Arbitrage</button></div><button id="reset">Reset inputs ↺</button></nav><div class="grid"><section><div class="row"><small id="title"></small><strong id="count"></strong></div><div class="metrics" id="stats"></div><svg viewBox="0 0 660 275" id="chart" role="img" aria-label="Simulated price or spread history"></svg><small id="legend"></small><p id="rule"></p></section><article><h2>Model inputs</h2><select id="market" aria-label="Scenario"><option>Trending</option><option>Choppy</option><option>Shock</option></select><div id="controls"></div></article></div><section><div class="row"><h2>Execution ledger</h2><button id="csv">Export CSV ↓</button></div><div class="scroll"><table id="ledger"></table></div><details><summary>How the simulation works</summary><p id="method"></p></details></section></main><footer>AI-assisted prototype · Simulated data only <a href="mailto:ahmadzer00k@gmail.com?subject=Signal%20Lab">Discuss a project ↗</a></footer><script>const el=id=>document.getElementById(id);
+const fmt=x=>x.toFixed(2), bars=180;
+let arb,rows,head;
+function build(){
+arb=location.hash==='#arbitrage';
+el('ema').className=arb?'':'on';el('arb').className=arb?'on':'';
+let options=arb?[['min','Minimum edge (bp)',0,60,12],['size','Max units',1,20,8]]:[['fast','Fast EMA',2,14,7],['slow','Slow EMA',15,50,22]];
+el('controls').innerHTML=options.concat([['fee','Fee per side (bp)',0,40,8],['slip','Slippage per side (bp)',0,50,4]]).map(([k,label,min,max,v])=>'<label>'+label+'<output id="'+k+'O"></output><input type="range" id="'+k+'" min="'+min+'" max="'+max+'" value="'+v+'"></label>').join('');
+render()
+}
+function render(){
+let p={};document.querySelectorAll('input').forEach(i=>{p[i.id]=+i.value;el(i.id+'O').textContent=i.value});
+let seed=827,rand=()=>((seed=seed*16807%2147483647)/2147483647),m=el('market').selectedIndex;
+let price=Array.from({length:bars},(_,i)=>100+Math.sin(i/6)*3+Math.cos(i/13)*2+(rand()-.5)*(m===1?8:2)+(m===0?i*.11:m===2&&i>=96?-18:0));
+let fee=p.fee/1e4,s=p.slip/1e4,buy=(1+s)*(1+fee),sell=(1-s)*(1-fee),curves=[],marks=[],stats;
+rows=[];
+if(!arb){
+function ema(n){let v=price[0];return price.map(x=>v+=(x-v)*2/(n+1))}
+let a=ema(p.fast),b=ema(p.slow),cash=10000,pos=0,peak=cash,dd=0;
+for(let i=p.slow+1;i<bars;i++){
+let up=a[i-1]>b[i-1],prev=a[i-2]>b[i-2],x=price[i],side='';
+if(up&&!prev&&!pos){pos=cash/(x*buy);cash=0;side='BUY'}
+else if(!up&&prev&&pos){cash=pos*x*sell;pos=0;side='SELL'}
+let equity=cash+pos*x;peak=Math.max(peak,equity);dd=Math.max(dd,1-equity/peak);
+if(side){rows.push([i+1,side,fmt(x),fmt(equity)]);marks.push([i,x,side==='BUY'])}
+}
+let last=cash+pos*price.at(-1);
+stats=[['Return',fmt((last/10000-1)*100)+'%'],['Max drawdown',fmt(dd*100)+'%'],['Position',pos?'Long':'Flat']];
+curves=[price,a,b];head=['Bar','Order','Mid ($)','Equity ($)'];
+el('legend').textContent='Grey · mid price / Lime · fast / Blue · slow / Dots · buy & sell';
+el('title').textContent='Synthetic asset / USD';
+el('rule').textContent='A fast EMA cross above the slow EMA buys at the next bar. A cross below exits. Change the fee to see the impact on returns.';
+el('method').textContent='Starting balance $10,000. EMAs start at the first observation. Signals wait for a full slow window. Orders use the entire available balance at the next mid price with adverse slippage and fees. Equity marks open units at mid, without an assumed exit. No leverage or shorts.';
+}else{
+let edge=[],gross=[],total=0,volume=0,passed=0;
+price.forEach((ask,i)=>{
+let bid=ask*(1+(18+32*Math.sin(i/7)+(rand()-.5)*(m===1?105:35)+(m===2&&i>90&&i<107?70:0))/1e4);
+let n=Math.min(p.size,Math.floor(rand()*10)+1),net=bid*sell-ask*buy,v=net/(ask*buy)*1e4;
+edge.push(v);gross.push((bid/ask-1)*1e4);
+if(v>=p.min&&net>0){passed++;total+=net*n;volume+=ask*buy*n;rows.push([i+1,fmt(ask),fmt(bid),n,fmt(v),fmt(net*n)]);marks.push([i,v,true])}
+});
+stats=[['Net P&L','$'+fmt(total)],['Fills',passed],['Avg edge',volume?fmt(total/volume*1e4)+' bp':'—']];
+head=['Tick','Ask A','Bid B','Size','Net bp','P&L ($)'];curves=[gross,edge,edge.map(()=>p.min)];
+el('title').textContent='Venue A → B / basis points';
+el('legend').textContent='Grey · gross edge / Lime · net edge / Blue · threshold';
+el('rule').textContent='Buy at the ask on A and sell at the bid on B only when the net edge clears the threshold. Size is capped by simulated depth.';
+el('method').textContent='Each tick is independent with pre-funded venues, simultaneous fills and synthetic depth of 1–10 units. Edge equals net proceeds less total cost, divided by total cost. 100 basis points equal 1%. No latency, leg failures, rebalancing or transfer costs are modeled.';
+}
+el('stats').innerHTML=stats.map(([k,v])=>'<div><small>'+k+'</small><b class="'+(String(v).startsWith('-')?'neg':'accent')+'">'+v+'</b></div>').join('');
+el('count').textContent=rows.length+' / 180 events';
+let low=Math.min(...curves.flat()),high=Math.max(...curves.flat()),X=i=>54+i*594/179,Y=v=>238-220*(v-low)/(high-low);
+el('chart').innerHTML=[0,.25,.5,.75,1].map(t=>'<path stroke="#344851" d="M54 '+(18+t*220)+'h594"/><text y="'+(23+t*220)+'" fill="#b4c7ca" font-size="14">'+(high-t*(high-low)).toFixed(1)+'</text>').join('')+curves.map((c,j)=>'<polyline fill="none" stroke="'+['#90a3af','#bef587','#79bfff'][j]+'" stroke-width="'+(j?2.6:1.6)+'" points="'+c.map((v,i)=>X(i)+','+Y(v)).join(' ')+'"/>').join('')+marks.map(([i,v,up])=>'<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="4" fill="'+(up?'#bef587':'#ff967e')+'" stroke="#102023"><title>'+ (i+1)+' · '+fmt(v)+'</title></circle>').join('')+[0,44,89,134,179].map(i=>'<text x="'+(X(i)-14)+'" y="266" fill="#b4c7ca">'+(i+1)+'</text>').join('');
+el('ledger').innerHTML='<tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+(rows.length?rows.slice().reverse().map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join(''):'<tr><td colspan="6">No orders met the rule.</td></tr>')
+}
+el('csv').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([[head,...rows].map(r=>r.join(',')).join('\n')],{type:'text/csv'}));a.download=arb?'spread.csv':'crossover.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+el('ema').onclick=()=>location.hash='crossover';el('arb').onclick=()=>location.hash='arbitrage';window.onhashchange=build;el('controls').oninput=render;el('market').onchange=render;el('reset').onclick=()=>{el('market').selectedIndex=0;build()};build()
+</script></body></html>
