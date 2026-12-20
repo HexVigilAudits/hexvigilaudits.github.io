@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daypost · Shared inbox for businesses and agencies</title>
+<meta name="description" content="See a sample customer enquiry move from a shared inbox to a named owner and a scheduled follow-up. Switch between business and agency examples.">
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#123b34;--mint:#d3fa9a;--line:#dbe0d3;--paper:#f9f9f2}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main,footer{width:min(1180px,90%);margin:auto}
+header,footer,.row,.person,.bar,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:25px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:25px;letter-spacing:-1.3px}
+.logo{width:31px;height:31px;display:inline-grid;place-items:center;border-radius:50% 50% 50% 4px;background:var(--ink);font:24px/1 Georgia;color:var(--mint)}
+a{color:inherit;text-underline-offset:4px}
+header a{font-size:14px;font-weight:600}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:clamp(44px,7vw,108px) 0}
+button{font:inherit;cursor:pointer;border:0;color:inherit;background:none;transition:background .18s ease}
+button:focus-visible,a:focus-visible{outline:3px solid #aa520e;outline-offset:5px}
+[role=group]{display:inline-flex;gap:3px;border:1px solid #cfd9ca;padding:4px;border-radius:32px}
+[role=group] button{font-size:14px;font-weight:600;padding:9px 17px;border-radius:25px}
+[aria-pressed=true]{background:var(--ink);color:white}
+h1{font:normal clamp(54px,6.05vw,88px)/.98 Georgia,serif;letter-spacing:-.058em;margin:30px 0 23px;text-wrap:balance}
+em{color:#307452}
+p{margin:0}
+.lede{color:#42635a;font-size:clamp(17px,1.43vw,20px);max-width:460px;line-height:1.55}
+.stage{background:#103c35;color:white;border-radius:30px;position:relative;padding:clamp(18px,3.1vw,44px);overflow:hidden;isolation:isolate}
+.stage:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 90% 110%,#528451,transparent 57%),radial-gradient(#ffffff1a .8px,transparent 1px);background-size:auto,13px 13px}
+.bar{font-size:13px;color:#dcf1df;margin-bottom:24px}
+.bar b{font-size:15px;color:white}
+.card{background:#fff;color:var(--ink);border-radius:19px;padding:clamp(18px,2.3vw,30px);box-shadow:0 14px 38px #001d192e}
+.person{justify-content:start;line-height:1.3}
+.person b{display:block;font-size:16px}
+small{display:block;font-size:13px;color:#516c64}
+.avatar{display:grid;place-items:center;width:42px;height:42px;flex-shrink:0;border-radius:50%;background:#ffdfca;color:#833e1b;font-weight:700}
+blockquote{margin:22px 0;padding:15px 18px;background:#f1f4f0;border-radius:0 16px 16px;font-size:16px;line-height:1.5}
+.line{border-top:1px solid #e3e8e0;padding:12px 0;font-size:14px;align-items:start}
+.line span{color:#5c6f69;flex-shrink:0}
+.line b{text-align:right;font-weight:600;overflow-wrap:anywhere}
+#step{color:#255e38;background:#def4ce;border-radius:30px;font-weight:650;font-size:12px;padding:5px 11px}
+.row{margin-top:23px}
+#advance{display:flex;justify-content:space-between;align-items:center;gap:10px;border-radius:13px;background:var(--mint);font-weight:700;padding:15px 20px;color:#163729;width:100%;text-align:left}
+#advance:hover{background:#ebffc8}
+#advance:after{content:"→";font-size:21px;line-height:1}
+#reset{color:#fff;font-size:14px;text-decoration:underline;text-underline-offset:4px;padding:12px 4px}
+#reset:disabled{opacity:.48;cursor:default}
+footer{border-top:1px solid var(--line);padding:23px 0 35px;flex-wrap:wrap;color:#506a61;font-size:13px}
+footer a{font-weight:700}
+@media(max-width:850px){main{grid-template-columns:1fr;gap:30px;padding:37px 0}h1{font-size:clamp(48px,10vw,72px);margin:22px 0 16px}.lede{max-width:580px}.stage{border-radius:22px}.bar{margin-bottom:18px}header{padding:18px 0}}
+@media(max-width:420px){[role=group] button{padding:9px 12px}.bar{font-size:12px}.bar b{font-size:14px}.line{font-size:13px}.row{margin-top:17px}#advance{font-size:15px;padding:14px}.stage{padding:16px}.card{padding:16px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="logo" aria-hidden="true">↗</span>Daypost</div><a href="#inbox">Try the inbox ↓</a></header>
+<main>
+<section>
+<div role="group" aria-label="Choose a team">
+  <button id="business" aria-pressed="true">For businesses</button>
+  <button id="agency" aria-pressed="false">For agencies</button>
+</div>
+<h1 id="headline">Give every lead <em>an owner.</em></h1>
+<p id="summary" class="lede">Turn a question on WhatsApp into a follow-up your team can track. Try it with a sample enquiry from a customer planning an event.</p>
+</section>
+<section class="stage" id="inbox" aria-label="Interactive shared inbox">
+  <div class="bar"><b id="team">Olive Kitchen</b><span>Sample inbox</span></div>
+  <div class="card" aria-live="polite" aria-atomic="true">
+    <div class="person"><span class="avatar" id="avatar">MJ</span><div><b id="sender">Mila Jensen</b><small id="source">WhatsApp · Catering enquiry</small></div></div>
+    <blockquote id="message">Could you cater a lunch for 24 people next Friday? We need a few vegetarian options.</blockquote>
+    <div class="line"><span>Stage</span><b id="step">New enquiry</b></div>
+    <div class="line"><span>Owner</span><b id="owner">Unassigned</b></div>
+    <div class="line"><span>Next step</span><b id="task">Choose a teammate</b></div>
+  </div>
+  <div class="row"><button id="advance">Assign to Alex</button><button id="reset" disabled>Reset</button></div>
+</section>
+</main>
+<footer><span>Independent AI-assisted concept · Fictional data · Simulated actions</span><a href="https://ahmadkhan4544.github.io/">Ahmad Ullah’s portfolio ↗</a></footer>
+<script>
+const find = id => document.getElementById(id)
+const examples = {
+  business: {
+    team: 'Olive Kitchen', avatar: 'MJ', sender: 'Mila Jensen',
+    source: 'WhatsApp · Catering enquiry',
+    message: 'Could you cater a lunch for 24 people next Friday? We need a few vegetarian options.',
+    title: 'Give every lead ', emphasis: 'an owner.',
+    summary: 'Turn a question on WhatsApp into a follow-up your team can track. Try it with a sample enquiry from a customer planning an event.',
+    owner: 'Alex', assignment: 'Prepare a menu and quote', task: 'Review menu · Today, 3 PM'
+  },
+  agency: {
+    team: 'Orbit Studio / Fern Hotel', avatar: 'RK', sender: 'Rae Kim',
+    source: 'Instagram · Hotel campaign',
+    message: 'I saw the weekend retreat offer. Could you send the dates for a group of eight?',
+    title: 'Keep each client’s leads ', emphasis: 'in context.',
+    summary: 'See which campaign sparked the conversation. Assign the enquiry to the right account manager and set a reminder for that client.',
+    owner: 'Sam', assignment: 'Check group availability', task: 'Confirm dates · Today, 4 PM'
+  }
+}
+let selected = 'business'
+let stage = 0
+function render() {
+  const example = examples[selected]
+  for (const key of ['team','avatar','sender','source','message','summary']) {
+    find(key).textContent = example[key]
+  }
+  for (const key of Object.keys(examples)) {
+    find(key).setAttribute('aria-pressed', String(selected === key))
+  }
+  const emphasis = document.createElement('em')
+  emphasis.textContent = example.emphasis
+  find('headline').replaceChildren(example.title, emphasis)
+  find('step').textContent = ['New enquiry','Assigned','Follow-up scheduled'][stage]
+  find('owner').textContent = stage ? example.owner : 'Unassigned'
+  find('task').textContent = ['Choose a teammate', example.assignment, example.task][stage]
+  find('advance').textContent = ['Assign to ' + example.owner, 'Schedule follow-up', 'Try the other team'][stage]
+  find('reset').disabled = stage === 0
+}
+function switchTeam(name) {
+  selected = name
+  stage = 0
+  render()
+}
+for (const name of Object.keys(examples)) {
+  find(name).onclick = () => switchTeam(name)
+}
+find('advance').onclick = () => {
+  if (stage === 2) {
+    switchTeam(selected === 'business' ? 'agency' : 'business')
+    return
+  }
+  stage += 1
+  render()
+}
+find('reset').onclick = () => switchTeam(selected)
+render()
+</script>
+</body>
+</html>
