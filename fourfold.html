@@ -5,12 +5,12 @@
 @media(max-width:760px){header{height:auto;min-height:74px;padding:14px 0}.mark{font-size:21px}header a{display:none}main,.old main{grid-template-columns:1fr;gap:18px;padding:28px 0}h1{font-size:clamp(60px,14vw,90px);margin:18px 0}h1 em{display:inline}p{margin:15px 0}.art{padding:7% 14%}.old main{padding:16px}.old .stage{order:0}.tools{padding:10px 0}.swatch{height:34px;width:34px}footer{font-size:11px}.tog button{padding:7px 10px}}
 @media(prefers-reduced-motion:reduce){svg{transition:none}svg:hover{transform:none}}
 </style>
-<header><div class="mark"><span class="flag"></span>Fourfold</div><nav class="tog" aria-label="Compare page designs"><button id="old" aria-pressed="false">Before</button><button id="new" aria-pressed="true">Redesign</button></nav><a href="https://ahmadkhan4544.github.io/">Portfolio ↗</a></header>
+<header><div class="mark"><span class="flag"></span>Fourfold</div><nav class="tog" aria-label="Compare page designs"><button id="old" aria-pressed="false">Before</button><button id="new" aria-pressed="true">Redesign</button></nav></header>
 <main><section class="content"><div class="tiny">The screenprint archive &nbsp; / &nbsp; <span id="num"></span></div><div aria-live="polite"><h1 id="name"></h1><p id="copy"></p></div><hr>
 <section class="tools"><div><span class="tiny">Ink study</span><br><strong id="color"></strong></div><div id="inks"></div></section><hr>
 <section class="tools"><button id="prev" aria-label="Previous print">←</button><span class="tiny">Browse the series</span><button id="next" aria-label="Next print">→</button></section></section>
 <div class="stage"><div class="art"><svg id="print" viewBox="0 0 440 520" role="img" aria-label="Original generative geometric print"></svg></div><div class="cap"><span id="caption"></span><span>2 inks / 440 × 520</span></div></div></main>
-<footer><span>Fictional studio · Independent AI-assisted design by Ahmad Ullah</span><a href="https://ahmadkhan4544.github.io/">View portfolio ↗</a></footer>
+<footer><span>Fictional studio · Independent AI-assisted design by Ahmad Ullah</span></footer>
 <script>
 const $=id=>document.getElementById(id),ink=[['Vermilion','#f34923'],['Ultramarine','#2e4ad7'],['Orchid','#cd59ab'],['Forest','#008354']],prints=[['Low','Tide','A shoreline drawn twice. Two sets of curves drift apart, then cross again where the water turns.'],['Night','Shift','A folded fan seen from above. The closer the ribs get, the darker the paper appears.'],['Open','Circuit','An impossible staircase on a single sheet. Follow the outer line until it turns into the centre.']];let n=0,k=0;
 function draw(){let [a,b,c]=prints[n],color=ink[k][1],i='0'+(n+1);$('num').textContent=i+' of 03';$('name').innerHTML=a+' <em>'+b+'</em>';$('copy').textContent=c;$('color').textContent=ink[k][0];$('caption').textContent='FF–'+i+' / '+a+' '+b;Array.from($('inks').children).forEach((el,j)=>el.setAttribute('aria-pressed',k===j));

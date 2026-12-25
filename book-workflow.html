@@ -9,7 +9,7 @@
 <label><input type=checkbox id=broken> Simulate a missing interior PDF</label>
 <button id=pay>Receive paid order</button><button class=alt id=replay disabled>Replay payment notice</button><button class=alt id=fix disabled>Restore PDF and retry</button><button class=alt id=ship disabled>Simulate shipment</button><button id=reset>Reset scenario</button></article>
 <article><h2>Fulfillment log</h2><div id=status role=status>Ready for a simulated Shopify order.</div><ol id=log></ol></article></section>
-<footer>AI-assisted concept · No uploads, payments, real PDFs, printing or live integrations.<a href="https://ahmadkhan4544.github.io/">Ahmad Ullah</a></footer></main>
+<footer>AI-assisted concept · No uploads, payments, real PDFs, printing or live integrations.</footer></main>
 <script>
 const el=k=>document.getElementById(k),log=t=>{let item=document.createElement('li');item.textContent=t;el('log').append(item)},statusMsg=t=>el('status').textContent=t;
 let phase,events,dupes,jobs;

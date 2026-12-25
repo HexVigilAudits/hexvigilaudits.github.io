@@ -3,7 +3,7 @@
 <main><header><strong>✳ Inkroom</strong><small>Workflow demo · Local only</small></header><h1>Every ad gets a second look.</h1><p>Try a brief. Edit the draft as the reviewer, then mark it ready for handoff.</p>
 <section><form id=brief><b>01 &nbsp; CLIENT BRIEF</b><label>Business<input id=brand required maxlength=70 value="Juniper Bakehouse"></label><label>What are you advertising?<textarea required id=offer rows=3 maxlength=400>Weekend pastry boxes with almond croissants and seasonal fruit tarts</textarea></label><label>Call to action<input id=cta required maxlength=90 value="Preorder by Friday for Saturday pickup"></label><label>Placement<select id=channel><option>Social post</option><option>Email</option></select></label><button>Generate preview →</button></form>
 <article><b>02 &nbsp; OWNER REVIEW</b><label>Editable draft<textarea id=copy rows=9 disabled placeholder="Generate a preview from the brief to begin."></textarea></label><output id=statusLine aria-live=polite>Waiting for a brief. Nothing has been sent.</output><button id=approve disabled>Mark ready for handoff</button></article></section>
-<footer>Independent AI-assisted prototype by <a href="https://ahmadkhan4544.github.io/">Ahmad Ullah</a>. Both roles shown for testing. Local templates simulate Claude. No data is stored or delivered.</footer></main>
+<footer>Independent AI-assisted prototype by Ahmad Ullah. Both roles shown for testing. Local templates simulate Claude. No data is stored or delivered.</footer></main>
 <script>
 const el=id=>document.getElementById(id),form=el('brief'),draft=el('copy'),btn=el('approve'),say=t=>el('statusLine').textContent=t;
 form.oninput=()=>{btn.disabled=draft.disabled=true;draft.value='';say('Brief changed. Generate a fresh preview.')};
