@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'; worker-src 'none'; frame-src 'none'; script-src 'sha256-ASRkUTaoz82tg+gGl9JK6CVlvnd8N3cOfN80tkvGP/w=' 'sha256-Szn0cBBrKTimXERxZwWFyLj6xoPqncvyI+/nGaGtp8E='; script-src-attr 'none'; style-src 'sha256-GO/VXhbOfvsL7RAFO6WVlF75M0N75u2mGd99JZXSIxc='; style-src-attr 'none'; img-src 'self'; font-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'; worker-src 'none'; frame-src 'none'; script-src 'sha256-Ocf4wBu+fmjzeIMZHk0ItGZnWQbeHaIpIrGIlL2v/eU=' 'sha256-jEQFsPIWkIymO0MDN0+aIfpip44l/w6K2KjC90JNiQM='; script-src-attr 'none'; style-src 'sha256-anqYvudGg5adTb4tx5H1lUKuoHHLZqKwScajUdAoJlc='; style-src-attr 'none'; img-src 'self'; font-src 'self'">
 <meta name="referrer" content="no-referrer">
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -20,7 +20,7 @@
 <meta property="og:image" content="https://hexvigilaudits.github.io/cover.jpg">
 <meta property="og:image:alt" content="HexVigil in white and electric blue with the HexVigil shield">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hexvigilaudits.github.io/#company","name":"HexVigil","url":"https://hexvigilaudits.github.io/","logo":"https://hexvigilaudits.github.io/icon.png"},{"@type":"Service","provider":{"@id":"https://hexvigilaudits.github.io/#company"},"name":"Smart contract security audits","serviceType":"Solidity and EVM security review","url":"https://hexvigilaudits.github.io/#services","description":"Scoped code review, written findings and optional verification of fixes.","@id":"https://hexvigilaudits.github.io/#audit"},{"@type":"WebSite","@id":"https://hexvigilaudits.github.io/#website","url":"https://hexvigilaudits.github.io/","name":"HexVigil","publisher":{"@id":"https://hexvigilaudits.github.io/#company"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://hexvigilaudits.github.io/#page","url":"https://hexvigilaudits.github.io/","name":"Smart Contract Audits for Solidity & EVM | HexVigil","description":"HexVigil reviews Solidity smart contracts for EVM teams. Explore our audit process, download a sample security report and request a quote for your project.","isPartOf":{"@id":"https://hexvigilaudits.github.io/#website"},"mainEntity":{"@id":"https://hexvigilaudits.github.io/#audit"},"inLanguage":"en"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hexvigilaudits.github.io/#company","name":"HexVigil","url":"https://hexvigilaudits.github.io/","logo":"https://hexvigilaudits.github.io/icon.png"},{"@type":"Service","provider":{"@id":"https://hexvigilaudits.github.io/#company"},"name":"Smart contract security audits","serviceType":"Solidity and EVM security review","url":"https://hexvigilaudits.github.io/#services","description":"Scoped code review, written findings and optional verification of fixes.","@id":"https://hexvigilaudits.github.io/#audit"},{"@type":"WebSite","@id":"https://hexvigilaudits.github.io/#website","url":"https://hexvigilaudits.github.io/","name":"HexVigil","publisher":{"@id":"https://hexvigilaudits.github.io/#company"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://hexvigilaudits.github.io/#page","url":"https://hexvigilaudits.github.io/","name":"Smart Contract Audits for Solidity & EVM | HexVigil","description":"HexVigil reviews Solidity smart contracts for EVM teams. See our audit process, read a sample report and get a quote for token, NFT, staking and DeFi contracts.","isPartOf":{"@id":"https://hexvigilaudits.github.io/#website"},"mainEntity":{"@id":"https://hexvigilaudits.github.io/#audit"},"inLanguage":"en"}]}</script>
 <style>*{box-sizing:border-box}
 :root{--bg:#020918;--line:#1a2a44;--text:#f6f9ff;--soft:#abbcd4;--blue:#32aaff;--card:#08152b;color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:15px}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit;color:inherit}button,summary{cursor:pointer}button{background:none;border:0;padding:0}h1,h2,h3,p{margin:0}h1,h2,h3,.fact strong{font-family:"Segoe UI",Arial,sans-serif;letter-spacing:-.048em;line-height:1.08;font-weight:700}p{color:var(--soft)}b{font-weight:600;color:#ecf4ff}a:hover,summary:hover,.link{color:#57baff}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #86ccff;outline-offset:4px}.skip{position:absolute;top:-200px;z-index:5;background:white;color:#031427;padding:12px}.skip:focus{top:0}
@@ -76,13 +76,67 @@ select:focus-visible{outline:3px solid #86ccff;outline-offset:3px}
 @media(max-width:740px){.process-note,.contract-view{align-items:flex-start;flex-direction:column;gap:16px}.process-title{gap:12px}.steps article{padding:22px}.steps .spread{margin-bottom:16px}.contracts{gap:8px}.contracts button{font-size:14px;padding:10px 13px}.contract-view{padding:21px}.top .btn{font-size:12px;padding-inline:10px}.steps small{font-size:14px}.steps .tile{width:43px;height:43px}.hero .actions{gap:9px}}
 @media(max-width:420px){.hero .actions .btn{padding-inline:10px}.top .btn{font-size:12px;padding-inline:8px}.top{gap:5px}.top .brand .name{width:90px}.top .brand .emblem{width:24px}.toggle{width:30px}.top .brand{gap:5px}}
 @media(max-width:360px){.top .btn{font-size:11px;padding:8px 6px}.hero .actions .btn{font-size:12px;padding-inline:8px}.top .brand .name{width:78px}.top .brand .emblem{width:21px}}
+
+/* Audit examples and engagement terms */
+#why-audit{border-bottom:1px solid var(--line)}
+#risk-title{text-wrap:balance}
+#why-audit .desc{max-width:80ch}
+.risk-grid{margin-top:34px}
+.risk-grid:has(.risk-options:not([hidden])){display:grid;grid-template-columns:30% minmax(0,1fr);gap:clamp(16px,2.4vw,32px)}
+.risk-options{display:grid;gap:10px;grid-template-rows:repeat(4,1fr)}
+.risk-options button{display:flex;align-items:center;gap:14px;padding:16px clamp(14px,1.6vw,23px);border:1px solid #1b3657;border-radius:12px;background:#061327;color:#ceddf2;font-weight:600;font-size:16px;line-height:1.35;text-align:left}
+.risk-options svg,.risk-options button span:last-child{flex:none;color:#51b8ff}
+.risk-options button span:last-child{font-size:21px;margin-left:auto;line-height:1}
+.risk-options button:hover{border-color:#429ce6}
+.risk-options button[aria-pressed=true]{border-color:#198ff5;background:linear-gradient(100deg,#0a3569,#082040);color:white;box-shadow:inset 3px 0 #1b9dff}
+.risk-examples{display:grid;gap:16px}
+.risk-panel{background:radial-gradient(ellipse at 95% 0%,#0b2a50,transparent 60%),linear-gradient(125deg,#0a1e39,#061123);border-color:#244469}
+.risk-panel small{color:#68bfff}
+.risk-panel h3{font-size:clamp(24px,2.25vw,32px);margin:13px 0 12px;text-wrap:balance}
+.risk-panel dl{margin:21px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:16px 0;border-block:1px solid #233f60}
+.risk-panel dl div+div{padding-left:clamp(16px,2.2vw,35px);border-left:1px solid #274567}
+.risk-panel dt{font-size:14px;color:#a6bedc}
+.risk-panel dd{font:600 clamp(18px,1.65vw,24px)/1.25 "Segoe UI",system-ui,sans-serif;margin:3px 0 0;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.risk-panel dl div:last-child dd{color:#63c3ff}
+.when{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:28px}
+.when p{max-width:79ch;font-size:16px}.when .link{flex:none}
+#why-hexvigil{grid-template-columns: .8fr 1.2fr;gap:7%}
+#why-hexvigil .reportlinks{gap:18px}
+.reasons{list-style:none;margin:0;padding:0}
+.reasons li{display:flex;gap:20px;align-items:flex-start}
+.reasons li+li{border-top:1px solid var(--line);padding-top:22px;margin-top:22px}
+.reasons h3{font-size:clamp(20px,1.7vw,24px);margin:0 0 8px;line-height:1.2}
+.reasons p{font-size:16px}
+.reasons .mini-icon{width:46px;height:46px}
+@media(min-width:861px){nav{white-space:nowrap;gap:clamp(15px,2vw,32px)}}
+@media(min-width:861px) and (max-width:1040px){nav{font-size:13px;gap:clamp(10px,1.35vw,14px)}.top .brand .name{width:102px}.top .brand .emblem{width:28px}.top .btn{padding-inline:10px}.risk-options button{gap:10px;font-size:15px;padding:15px 11px}}
+@media(max-width:860px){
+#why-hexvigil,.risk-grid:has(.risk-options:not([hidden])){grid-template-columns:minmax(0,1fr);gap:24px}
+.risk-grid{margin-top:24px}.risk-options{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:9px}
+.risk-options button{padding:15px 14px}.risk-options button span:last-child{display:none}
+.when{flex-direction:column;align-items:flex-start;gap:12px;margin-top:18px}
+#why-hexvigil .reasons{margin-top:10px}
+nav.open{max-height:calc(100dvh - 80px);overflow-y:auto}
+}
+@media(max-width:580px){
+.risk-grid:has(.risk-options:not([hidden])){gap:14px}.risk-panel{padding:19px 17px}
+.risk-panel small{font-size:11px}.risk-panel p,.when p,.reasons p{font-size:15px}
+.risk-options button{font-size:14px;gap:9px;padding:12px 11px}.risk-options svg{width:19px;height:19px}
+.risk-panel dl{margin:16px 0;padding-block:13px}.risk-panel dt{font-size:12px}
+.risk-panel dl div+div{padding-left:10px}.risk-panel dd{font-size:clamp(14px,3.8vw,18px)}
+.reasons li{gap:14px}.reasons .mini-icon{width:36px;height:36px;border-radius:9px}.reasons svg{width:20px;height:20px}
+#why-hexvigil .reportlinks{gap:14px}#why-hexvigil .link{font-size:14px}
+}
+@media(max-width:430px){.risk-options button{font-size:13px;gap:6px;padding:12px 9px;justify-content:center;text-align:center;min-height:46px}.risk-options svg{display:none}}
+@media(max-width:365px){.risk-panel dl{grid-template-columns:1fr;gap:6px}.risk-panel dl div,.risk-panel dl div+div{display:flex;justify-content:space-between;align-items:baseline;padding:0;border:0}}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap top">
 <a href="./" class="brand" aria-label="HexVigil home"><span class="emblem"><img src="icon.png" alt="" width="800" height="800"></span><span class="name"><img src="wordmark.png" alt="HexVigil" width="800" height="800"></span></a>
-<nav id="nav" aria-label="Primary"><a href="#services">Services</a><a href="#process">Process</a><a href="#research">Contests</a><a href="#example">Report</a><a href="#faq">FAQ</a></nav>
+<nav id="nav" aria-label="Primary"><a href="#why-audit">Why audit?</a><a href="#services">Services</a><a href="#process">Process</a><a href="#why-hexvigil">Why HexVigil</a><a href="#research">Contests</a><a href="#example">Report</a><a href="#faq">FAQ</a></nav>
 <a class="btn ghost" href="#contact">Get an Audit Quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
 <button class="toggle" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
 </div></header>
@@ -119,6 +173,45 @@ select:focus-visible{outline:3px solid #86ccff;outline-offset:3px}
 <div class="fact"><strong>50<span>+</span></strong><p>Audits, contests &amp;<br> bounty programs</p></div>
 <div class="fact"><strong>40<span>+</span></strong><p>Security researchers<br> on our team</p></div>
 </div></section>
+<section class="wrap block" id="why-audit" aria-labelledby="risk-title">
+<div class="kicker">Protocol risk</div>
+<h2 id="risk-title">Why smart contract audits matter</h2>
+<p class="desc">Your tests can pass while a withdrawal still pays the wrong amount. An independent audit checks the rules your users rely on before a mistake locks funds or triggers an irreversible transfer.</p>
+<div class="risk-grid">
+<div class="risk-options" id="risk-options" role="group" aria-label="Explore audit examples" hidden>
+<button type="button" aria-controls="risk-vault"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><ellipse cx="10" cy="5.5" rx="7.5" ry="3"/><path d="M2.5 5.5V11c0 1.6 3.3 3 7.5 3m7.5-8.5V9M2.5 11v5.5c0 1.6 3.3 3 7.5 3"/><circle cx="17" cy="16.5" r="5"/></svg><span>Vault accounting</span><span aria-hidden="true">→</span></button>
+<button type="button" aria-controls="risk-access"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><circle cx="8" cy="15.5" r="5.5"/><path d="m12 11.5 9-9m-4 4 3 3M14 9.5l2 2M6.8 16.6h.1"/></svg><span>Admin permissions</span><span aria-hidden="true">→</span></button>
+<button type="button" aria-controls="risk-upgrade"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="m12 2 10 5-10 5L2 7l10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>Contract upgrades</span><span aria-hidden="true">→</span></button>
+<button type="button" aria-controls="risk-oracle"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 19h18M3 5v14M6 13l4-5 4 3 7-8M16 3h5v5"/></svg><span>Price feeds</span><span aria-hidden="true">→</span></button>
+</div>
+<div class="risk-examples" aria-live="polite" aria-atomic="true">
+<article id="risk-vault" class="risk-panel">
+<small>Illustrative example &nbsp; / &nbsp; 01</small>
+<h3>Will depositors get their fair share?</h3><p>A fee-free vault holds 120 tokens. A depositor owns 25 of its 100 shares. If the contract pays one token per share, the depositor loses five tokens on withdrawal.</p>
+<dl><div><dt>Vault assets</dt><dd>120 tokens</dd></div><div><dt>Ownership</dt><dd>25%</dd></div><div><dt>Fair payout</dt><dd>30 tokens</dd></div></dl>
+<p><b>Audit focus</b> &nbsp;We check the math across deposits, gains and withdrawals, including how the contract rounds fractional amounts.</p>
+</article>
+<article id="risk-access" class="risk-panel">
+<small>Illustrative example &nbsp; / &nbsp; 02</small>
+<h3>Who really controls token supply?</h3><p>A project promises that three signers must approve new tokens. If one administrator can grant minting rights alone, the approval policy may exist only on paper.</p>
+<dl><div><dt>Policy</dt><dd>3 signers</dd></div><div><dt>Role admin</dt><dd>1 signer</dd></div><div><dt>Risk</dt><dd>Dilution</dd></div></dl>
+<p><b>Audit focus</b> &nbsp;We trace both the right to mint and the power to grant that right, then compare the approval paths with the published rules.</p>
+</article>
+<article id="risk-upgrade" class="risk-panel">
+<small>Illustrative example &nbsp; / &nbsp; 03</small>
+<h3>Will balances survive the upgrade?</h3><p>A proxy keeps its stored data when the implementation changes. If the new code reads an old balance from the wrong location, users could lose access to their deposits.</p>
+<dl><div><dt>Before</dt><dd>80 shares</dd></div><div><dt>Change</dt><dd>New logic</dd></div><div><dt>Expected</dt><dd>80 shares</dd></div></dl>
+<p><b>Audit focus</b> &nbsp;For an upgrade that should preserve balances, we compare storage layouts and check that existing accounts retain their shares and permissions.</p>
+</article>
+<article id="risk-oracle" class="risk-panel">
+<small>Illustrative example &nbsp; / &nbsp; 04</small>
+<h3>What if a price feed stops updating?</h3><p>A lending market accepts prices up to 15 minutes old. If it keeps using an older price after a sharp drop, it may allow a loan against collateral that is worth too little.</p>
+<dl><div><dt>Max age</dt><dd>15 min</dd></div><div><dt>Price age</dt><dd>42 min</dd></div><div><dt>Status</dt><dd>Stale</dd></div></dl>
+<p><b>Audit focus</b> &nbsp;We check price timestamps, decimal conversions and the rules for borrowing or liquidating when data is stale or unavailable.</p>
+</article>
+</div></div>
+<div class="when"><p><b>When to book</b> &nbsp; Plan the review once the code is stable, with time for fixes before launch. Revisit the scope after an upgrade or a change to how funds move.</p><a href="#why-hexvigil" class="link">Why choose HexVigil? ↓</a></div>
+</section>
 <section class="wrap block split" id="services"><div><div class="kicker">Services</div><h2>Smart contract audit services</h2><p>Choose a full source code audit, a design review before implementation or a retest after fixes.</p><div class="stages" role="group" aria-label="Select a review"><button type="button" data-choice="0" aria-pressed="false" aria-controls="review0"><span>Design review</span><span aria-hidden="true">→</span></button><button type="button" data-choice="1" aria-pressed="true" aria-controls="review1"><span>Smart contract audit</span><span aria-hidden="true">→</span></button><button type="button" data-choice="2" aria-pressed="false" aria-controls="review2"><span>Fix verification</span><span aria-hidden="true">→</span></button></div></div><div id="reviews" aria-live="polite"><article class="review" id="review0" hidden><small>Before implementation</small><h3>Design review</h3><p>Share your design and trust assumptions. We map who can move funds, change permissions or approve an upgrade.</p><div class="receive"><b>What you receive</b><p>A diagram of roles and decisions, with open questions to settle before coding.</p></div><a class="link" href="#contact">Get an Audit Quote ↗</a></article><article class="review" id="review1"><small>Before deployment</small><h3>Smart contract audit</h3><p>Choose the Solidity contracts and a fixed commit. We review asset flows, access control, accounting rules and external dependencies within that scope.</p><div class="receive"><b>What you receive</b><p>A report tied to the reviewed code, with prioritized findings, their impact and recommended changes.</p></div><a class="link" href="#contact">Get an Audit Quote ↗</a></article><article class="review" id="review2" hidden><small>After changes</small><h3>Fix verification</h3><p>Send the original findings and the patch. We compare each change with the agreed recommendation and flag anything that still needs attention.</p><div class="receive"><b>What you receive</b><p>A status for each finding, the reviewed revision and any unresolved questions.</p></div><a class="link" href="#contact">Get an Audit Quote ↗</a></article></div></section>
 <section class="wrap audit-types" id="coverage" aria-labelledby="coverage-title"><h2 id="coverage-title" class="kicker">Contracts we review</h2>
 <div class="contracts" role="group" aria-label="Select a contract type"><button type="button" data-protocol="0" aria-pressed="true" aria-controls="subject-0">Token</button><button type="button" data-protocol="1" aria-pressed="false" aria-controls="subject-1">NFT</button><button type="button" data-protocol="2" aria-pressed="false" aria-controls="subject-2">Staking</button><button type="button" data-protocol="3" aria-pressed="false" aria-controls="subject-3">DeFi</button><button type="button" data-protocol="4" aria-pressed="false" aria-controls="subject-4">Custom</button></div>
@@ -133,6 +226,16 @@ select:focus-visible{outline:3px solid #86ccff;outline-offset:3px}
 <li><article><div class="spread"><span class="tile"><svg width="26" height="26" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5zM14 3v6h5M8 14l3 3 5-5"/></svg></span><small>06</small></div><h3>Report & retest</h3><p>You receive a report tied to the reviewed commit. Each finding includes its impact, evidence and a suggested fix. An agreed retest records the status of each change.</p></article></li></ol>
 <div class="process-note"><div><strong>Working with private code?</strong><p>Start with a project summary. We agree on confidentiality, access and approved tools before you share source code.</p></div><a class="btn primary" href="#contact">Get an Audit Quote ↗</a></div>
 </section></div>
+<section class="wrap block split" id="why-hexvigil" aria-labelledby="choice-title">
+<div><div class="kicker">Working with us</div>
+<h2 id="choice-title">Why choose HexVigil?</h2>
+<p>Before you deploy, your team needs to know which issues could affect users, what to fix first and which risks remain. See how we document those decisions in a sample escrow review.</p>
+<div class="actions reportlinks"><a href="#example" class="btn primary">See a sample report ↓</a><a href="#contact" class="link">Get an Audit Quote ↗</a></div>
+</div>
+<ul class="reasons"><li><span class="mini-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg></span><div><h3>A scope you can verify</h3><p>We name the contracts, commit and exclusions in writing. Your engineers can compare the release with the exact version we reviewed.</p></div></li>
+<li><span class="mini-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="m3 12 4 0 3-8 4 16 3-8h4"/></svg></span><div><h3>Tests based on your protocol’s rules</h3><p>Tell us what must always hold, such as a fixed supply cap. When invariant testing is in scope, we check that rule across different sequences of transactions.</p></div></li>
+<li><span class="mini-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></svg></span><div><h3>Control over private code</h3><p>We agree on access before you share the repository. You decide whether we may use AI, which tool we may use and what it may see. A human auditor reviews the findings.</p></div></li>
+<li><span class="mini-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8.5 14l2.5 2.5 5-5"/></svg></span><div><h3>Evidence for each fix</h3><p>Each finding explains who could be affected, why the issue matters and what to change. If you book a retest, we record the patch version and which issues remain open.</p></div></li></ul></section>
 <section class="wrap block" id="research"><div class="kicker">Audit contests</div><h2>Our researchers’ contest history</h2><p class="desc">Explore individual entries in public audit contests by closing year.</p><div class="history-bar"><div role="group" aria-label="Filter contests by closing year" class="years"><button type="button" aria-pressed="true" data-year="All">All</button><button type="button" aria-pressed="false" data-year="2026">2026</button><button type="button" aria-pressed="false" data-year="2025">2025</button><button type="button" aria-pressed="false" data-year="2024">2024</button><button type="button" aria-pressed="false" data-year="2023">2023</button></div><span role="status" id="total">21 contests</span></div><ul class="contests" role="list"><li data-closed="2026">K2</li>
 <li data-closed="2026">Monetrix</li>
 <li data-closed="2026">Chainlink Payment Abstraction V2</li>
@@ -179,7 +282,7 @@ select:focus-visible{outline:3px solid #86ccff;outline-offset:3px}
 <div role="status" id="feedback"></div><textarea id="fallback" aria-label="Your prepared brief" readonly hidden rows="6"></textarea>
 </form></div></section>
 </main>
-<footer><div class="wrap foot"><a href="./" class="brand" aria-label="HexVigil home"><span class="emblem"><img src="icon.png" alt="" width="800" height="800"></span><span class="name"><img src="wordmark.png" alt="HexVigil" width="800" height="800"></span></a><span>© HexVigil</span><a href="#process">Process</a><a href="#ready">Checklist</a><a href="#example">Sample report</a><a href="smart-contract-audit-cost.html">Cost guide</a><a href="#contact">Get an Audit Quote ↗</a></div></footer>
+<footer><div class="wrap foot"><a href="./" class="brand" aria-label="HexVigil home"><span class="emblem"><img src="icon.png" alt="" width="800" height="800"></span><span class="name"><img src="wordmark.png" alt="HexVigil" width="800" height="800"></span></a><span>© HexVigil</span><a href="#why-audit">Why audit?</a><a href="#why-hexvigil">Why HexVigil</a><a href="#process">Process</a><a href="#ready">Checklist</a><a href="#example">Sample report</a><a href="smart-contract-audit-cost.html">Cost guide</a><a href="#contact">Get an Audit Quote ↗</a></div></footer>
 <script>const $=id=>document.getElementById(id);
 const toggle=document.querySelector('.toggle');
 function menu(open){toggle.setAttribute('aria-expanded',String(open));$('nav').classList.toggle('open',open)}
@@ -256,4 +359,19 @@ document.querySelectorAll('[data-quote]').forEach(a=>a.addEventListener('click',
 }));
 $('protocol').onchange=()=>{showContract(Math.max(0,$('protocol').selectedIndex-1));feedback('')};
 showContract(Math.max(0,$('protocol').selectedIndex-1));
+
+// All examples remain readable without scripting.
+const riskOptions=$('risk-options');
+const riskButtons=Array.from(riskOptions.querySelectorAll('button'));
+function displayExample(selected){
+ riskButtons.forEach(button=>{
+  const current=button===selected;
+  button.setAttribute('aria-pressed',String(current));
+  $(button.getAttribute('aria-controls')).hidden=!current;
+ });
+}
+riskButtons.forEach(button=>button.addEventListener('click',()=>displayExample(button)));
+displayExample(riskButtons[0]);
+riskOptions.hidden=false;
+
 </script></body></html>
