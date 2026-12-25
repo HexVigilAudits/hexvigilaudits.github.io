@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'; worker-src 'none'; frame-src https://docs.google.com/forms/; script-src 'sha256-KIPpmOHYwwXdWJEVbdMzSmfZLhREoT67oG0PgGg8ShU=' 'sha256-XMumPX8VpNi3ybGJlKFpTLU2jceNfJ5sSP0Bcc8303M='; script-src-attr 'none'; style-src 'sha256-oMfYd7XoncPYhei11EL2lWILMqF/VXpXQKjLCSDZ4tA='; style-src-attr 'none'; img-src 'self'; font-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action https://docs.google.com/forms/d/e/1FAIpQLSdBLe8LPXGKQRdtJoPiGQcqrYMEgFquHF0k3EUk_s_cSDlG5g/formResponse; object-src 'none'; connect-src 'none'; worker-src 'none'; frame-src https://docs.google.com/forms/; script-src 'sha256-KIPpmOHYwwXdWJEVbdMzSmfZLhREoT67oG0PgGg8ShU=' 'sha256-8ONQLPsLohg5SPfYIAnO52r4JEiUQ3R9tIPXpu+y7qk='; script-src-attr 'none'; style-src 'sha256-xGEVs0c1Knh7UCj8aEiutsqkScxerjY9SgM8E8mVfJA='; style-src-attr 'none'; img-src 'self'; font-src 'self'">
 <meta name="referrer" content="no-referrer">
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -69,7 +69,7 @@ h1{font-size:clamp(49px,5.77vw,82px);letter-spacing:-.06em;line-height:1.03;marg
 select:focus-visible{outline:3px solid #86ccff;outline-offset:3px}
 #contact form,#contact .pair>*{min-width:0}
 #contact h2{font-size:clamp(34px,3.55vw,50px)}
-#contact .hint{font-size:14px;color:#b1c7e4;margin-bottom:20px}.quote-next{list-style:none;padding:0;margin:25px 0;max-width:46ch}.quote-next li{display:flex;gap:13px;align-items:baseline;color:#ccdcf0;font-size:16px;margin-top:11px}.quote-next li:before{content:"✓";color:#46b4ff;flex:none}
+
 .top .btn{white-space:nowrap}.hero .btn{white-space:nowrap}
 @media(min-width:861px) and (max-width:1130px){nav{gap:18px;font-size:14px}.top{gap:12px}.top .btn{font-size:13px;padding-inline:14px}.steps{gap:12px}.steps article{padding:20px}}
 @media(min-width:741px) and (max-width:860px){.hero .btn{padding:11px 10px;font-size:13px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -156,24 +156,81 @@ nav.open{max-height:calc(100dvh - 80px);overflow-y:auto}
 .founder-name{display:flex;align-items:center;gap:16px;border-bottom:1px solid #294267;padding:22px 0;margin-bottom:22px}
 .initials{display:grid;place-items:center;border:1px solid #1769b8;border-radius:50%;width:60px;height:60px;flex:none;color:#83cbff;background:linear-gradient(135deg,#0d3d77,#061b3c);font:600 22px/1 Arial,sans-serif;letter-spacing:-.04em}
 .founder h3{font-size:28px;margin:0 0 4px}.founder-name p{font-size:14px}
-.intake{border:1px solid #1d3555;background:linear-gradient(125deg,#0a1c36,#061123);padding:clamp(20px,2.5vw,36px);border-radius:16px}
+
 .inline{color:#69bfff;text-decoration:underline;text-underline-offset:3px}
-.intake .actions{margin-top:21px}
-dialog{position:fixed;overflow:hidden;color:var(--text);background:#08152b;padding:0;border:1px solid #28476a;border-radius:15px;width:min(720px,96vw);max-width:96vw;height:min(1100px,94vh);height:min(1100px,94dvh);max-height:96dvh;margin:auto}
-dialog[open]{display:flex;flex-direction:column}body:has(dialog[open]){overflow:hidden}
-dialog::backdrop{background:rgba(0,6,17,.83)}
-.dialogtop{display:flex;gap:12px;align-items:center;padding:10px 16px;flex:none}
-.dialogtop .btn{min-height:36px;font-size:14px;padding:9px 16px}.dialogtop .link{margin-left:auto;font-size:14px}
-.formbody{flex:1;background:#f3f6ff;min-height:0}.formbody iframe{display:block;height:100%;width:100%;border:0;color-scheme:light}
+
+
+
+
+
+
+
 .foot{gap:18px;justify-content:flex-start}.foot a{white-space:nowrap}
 @media(min-width:741px) and (max-width:1000px){.hero .btn{padding-inline:11px;font-size:13px}.hero .btn svg{display:none}.hero .lead p{max-width:97%}}
 @media(max-width:860px){.record-list li{align-items:start;flex-direction:column;gap:12px}.hero .lead p{max-width:500px}.notes-list{grid-template-columns:1fr}}
 @media(max-width:740px){.hero h1{font-size:clamp(35px,10vw,62px)}.hero .lead p{font-size:16px}.hero .actions{gap:9px}.work-nav{gap:11px 22px}.hero .btn{font-size:14px;padding-inline:13px}.foot{gap:14px 20px}.hero .btn svg{display:none}}
-@media(max-width:540px){.hero .actions{max-width:340px;margin:auto}.hero .btn{width:100%}.hero .lead p{max-width:39ch}.hero .intro{padding-top:43px}.founder-name{gap:11px}.founder-name p{font-size:13px}.initials{width:47px;height:47px;font-size:18px}.founder h3{font-size:25px}.contests li a{padding:12px;grid-template-columns:1fr 14px;gap:6px}.contests li a span:nth-child(2){font-size:12px}.contests li a span:last-child{font-size:15px}.dialogtop{padding:10px;gap:9px}.dialogtop .link{font-size:13px}.dialogtop strong{font-size:14px}.dialogtop .btn{padding:7px 10px}.intake .btn{width:100%}dialog{height:98dvh;max-height:98dvh;width:99vw;max-width:99vw}}
-@media(max-width:350px){.dialogtop strong{display:none}.dialogtop .link{margin-left:0;margin-right:auto}}
+@media(max-width:540px){.hero .actions{max-width:340px;margin:auto}.hero .btn{width:100%}.hero .lead p{max-width:39ch}.hero .intro{padding-top:43px}.founder-name{gap:11px}.founder-name p{font-size:13px}.initials{width:47px;height:47px;font-size:18px}.founder h3{font-size:25px}.contests li a{padding:12px;grid-template-columns:1fr 14px;gap:6px}.contests li a span:nth-child(2){font-size:12px}.contests li a span:last-child{font-size:15px}}
 
-.split .dialogtop .link{margin-top:0}.intake .btn:focus-visible{outline-offset:4px}
 
+
+
+/* Audit intake */
+#contact{background:radial-gradient(ellipse 60% 75% at 10% 20%,#08234b99,transparent 80%),#040e20}
+.intake-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr);grid-template-rows:auto 1fr;column-gap:clamp(28px,5.4vw,88px);padding-block:clamp(48px,5vw,80px);align-items:start}
+.intake-intro{grid-area:1/1}.intake-aside{grid-area:2/1}.intake-main{grid-area:1/2/3/3;min-width:0}
+.intake-intro h2{margin-bottom:18px}.intake-intro p{max-width:41ch}
+.intake-aside h3{margin-top:37px;font-size:21px;letter-spacing:-.025em}
+.next-steps{counter-reset:item;list-style:none;margin:24px 0 30px;padding:0}
+.next-steps li{position:relative;display:flex;align-items:flex-start;gap:16px;padding-bottom:21px}
+.next-steps li:last-child{padding-bottom:0}
+.next-steps li:before{counter-increment:item;content:"0" counter(item);display:grid;place-items:center;flex:none;width:35px;height:35px;border-radius:50%;border:1px solid #20598c;color:#68c2ff;background:#092241;font:600 14px/1 Consolas,monospace}
+.next-steps li:not(:last-child):after{content:"";position:absolute;width:1px;top:41px;bottom:4px;background:#23496e;left:18px}
+.next-steps strong{font-size:17px;letter-spacing:-.015em}.next-steps p{font-size:15px;max-width:43ch;margin-top:4px}
+.direct{padding-top:21px;border-top:1px solid var(--line)}.direct p{font-size:15px}
+.direct .mail-actions{margin-top:13px}.direct .btn{background:#091930;color:#c3e5ff;border-color:#255079;box-shadow:none;font-size:14px;padding:10px 14px;min-height:42px}
+.direct .btn:hover{border-color:#5eb8fc;color:white}
+#brief{border:1px solid #234266;box-shadow:0 22px 60px #01061038;padding:clamp(22px,2.4vw,34px);background:linear-gradient(135deg,#0b203e,#06152c 60%);scroll-margin-top:12px}
+.request-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:21px}
+.request-heading h3{font-size:24px;margin:0}.request-heading span,.optional{font-size:13px;color:#a5bbd7;font-weight:400}
+.request-heading b,#brief label b{color:#65bfff}
+#brief .field-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#brief label,#brief legend{font-size:14px;font-weight:600;color:#e6effc;line-height:1.45}
+#brief label{margin-bottom:16px;display:block;min-width:0}
+#brief :is(input:not([type=radio]),textarea,select){display:block;width:100%;min-width:0;max-width:100%;color:#f2f7ff;background-color:#030d21;border:1px solid #2a4669;border-radius:8px;padding:10px 12px;line-height:1.4;font-size:16px;margin-top:7px;min-height:45px}
+#brief :is(input:not([type=radio]),textarea,select):focus{outline:0;box-shadow:0 0 0 3px #1486fb42;border-color:#50b0ff}
+#brief textarea{min-height:100px}#brief .help,.privacy-msg{font-size:13px;line-height:1.55;color:#a8bdd8}
+#safe-brief{margin:-8px 0 18px;display:flex;align-items:flex-start;gap:7px}
+#safe-brief svg{color:#62bbff;flex:none;margin-top:2px}
+.code-access{margin:0;border:0;padding:0;min-width:0}
+.code-access legend{padding:0 0 8px}
+.code-access>div{display:flex;gap:8px}
+#brief .code-access label{position:relative;margin:0;flex:1;cursor:pointer}
+.code-access input{position:absolute;opacity:0;width:1px;height:1px;margin:0;padding:0}
+.code-access span{display:flex;align-items:center;justify-content:center;gap:9px;min-height:43px;padding:7px 4px;text-align:center;font-weight:500;background-color:#061126;border:1px solid #2b4669;border-radius:8px;color:#c2d2e8}
+.code-access span:before{content:"";height:12px;width:12px;border:1px solid #7291b1;border-radius:50%;flex:none}
+.code-access input:checked+span{color:#fff;border-color:#168dfe;background:#0b2e56}
+.code-access input:checked+span:before{border-color:#55bcff;background:#56bcff;box-shadow:inset 0 0 0 2px #0b2e56}
+.code-access input:focus-visible+span{outline:3px solid #83cbff;outline-offset:2px}
+.code-access span:hover{border-color:#53a7e8}
+#accessHelp{margin:8px 0 0}#repository{margin-top:15px}#link-rule{margin-top:-9px}
+.extra-fields{padding:0;margin:17px 0;border-block:1px solid #233c5c}
+.extra-fields summary{min-height:48px;padding:13px 0;display:flex;gap:7px;align-items:center;justify-content:flex-start;color:#74c5ff;font-size:14px}
+.extra-fields summary:after{margin-left:auto}
+.extra-fields .field-pair{margin-top:4px}
+.form-buttons{display:flex;align-items:center;gap:18px;margin-top:17px;flex-wrap:wrap}
+.form-buttons button{font-size:16px;min-width:215px}.form-buttons .help{font-size:14px}
+#offline{margin-top:12px;font-size:15px;color:#fcdaa4}
+#delivery{scroll-margin-top:30px}#postState{font-size:15px;margin-bottom:16px}
+#delivery iframe{border:0;display:block;width:100%;height:clamp(265px,42vh,460px);background:#f0f5ff;margin-bottom:18px;border-radius:10px;color-scheme:light}
+#receiptTitle:focus{outline:none}
+#delivery .actions{gap:18px}.intake-fallback .btn{margin-top:16px}
+@media(max-width:985px){.intake-grid{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);column-gap:24px}.next-steps li{gap:12px}.direct .btn{padding-inline:10px;font-size:13px}.direct .mail-actions{gap:8px}#brief .field-pair{gap:12px}}
+@media(max-width:860px){.intake-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:26px;max-width:680px}.intake-intro,.intake-main,.intake-aside{grid-area:auto}.intake-main{grid-row:2}.intake-intro p,.next-steps p{max-width:60ch}.intake-aside h3{margin-top:10px}.intake-aside{grid-row:3}}
+@media(max-width:560px){.intake-grid{padding-block:38px;gap:22px}.intake-intro h2{margin-bottom:13px}.intake-intro p{font-size:16px}#brief{padding:19px 16px;border-radius:13px}.request-heading h3{font-size:21px}.request-heading{gap:6px;margin-bottom:16px}.request-heading span{font-size:12px}#brief .field-pair{grid-template-columns:minmax(0,1fr);gap:0}.form-buttons{flex-direction:column;gap:9px}.form-buttons button{width:100%}.code-access>div{gap:6px}.code-access span{gap:6px;font-size:13px}.code-access span:before{width:10px;height:10px}#brief textarea{min-height:118px}#delivery iframe{height:56dvh}#delivery .actions{gap:12px}.next-steps p{font-size:15px}}
+@media(max-width:410px){.code-access span:before{display:none}.code-access span{font-size:13px}.request-heading span{font-size:11px}.request-heading h3{font-size:19px}#delivery .actions .link{font-size:14px}}
+@media(forced-colors:active){.code-access input:checked+span{outline:2px solid Highlight}.code-access input:focus-visible+span{outline-offset:4px}}
+
+html:has(#contact:target){scroll-behavior:auto}#brief input:user-invalid,#brief textarea:user-invalid{border-color:#ff997e}#brief #repo:invalid{border-color:#ff997e}#repository:has(#repo:invalid) #link-rule{color:#ffbdad}@media(min-width:861px){.intake-grid{padding-block:clamp(40px,4vw,68px)}#brief label{margin-bottom:14px}.request-heading{margin-bottom:17px}}
 </style>
 </head>
 <body>
@@ -349,17 +406,69 @@ dialog::backdrop{background:rgba(0,6,17,.83)}
 <details><summary>What happens after the report?</summary><p>Your team decides which changes to make. If we agreed on a retest, send the patch and its revision so we can document which findings have been addressed.</p></details>
 <details><summary>Does an audit guarantee safety?</summary><p>No. Findings apply to a specific version and scope. Changes to code, dependencies or deployment settings can introduce new risks.</p></details>
 </div></section>
-<section id="contact" class="layer"><div class="wrap block split"><div><div class="kicker">Work with HexVigil</div><h2>Request an Audit</h2><p>Tell us about your project. We review the scope before we confirm the price and timeline.</p>
-<ul class="quote-next"><li>Choose your review preferences.</li><li>Enter your email and a short brief in the form.</li><li>Submit your request here and look for the confirmation.</li></ul>
-<p class="note">Prefer email? Contact us directly instead.</p><div class="actions mail-actions"><a class="btn primary email-cta" href="mailto:ahmadzer00k@gmail.com?subject=HexVigil%20audit%20inquiry"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email HexVigil</a><button type="button" id="copyAddress" class="btn ghost"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v1"/></svg>Copy email</button></div><p role="status" id="emailStatus"></p></div><div id="brief" class="intake"><h3>Review preferences</h3><p class="hint">Your selections carry over to the inquiry form.</p>
-<label>Type of review<select id="kind"><option>Design review</option><option selected>Smart contract audit</option><option>Fix verification</option></select></label>
-<label>Contract type<select id="protocol"><option selected>To be confirmed</option><option>ERC-20 tokens</option><option>NFT collections</option><option>Staking &amp; rewards</option><option>DeFi protocols</option><option>Custom EVM systems</option></select></label>
-<label>AI review preference<select id="ai"><option>Discuss before use</option><option>No AI tools</option></select></label>
-<p class="note">The form opens here using Google Forms. Share public information only. Leave out private source code, keys and access links. <a class="inline" href="privacy.html">Privacy Policy</a></p>
-<div class="actions"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdBLe8LPXGKQRdtJoPiGQcqrYMEgFquHF0k3EUk_s_cSDlG5g/viewform" class="btn primary" id="openInquiry" target="_blank" rel="noopener noreferrer">Continue to inquiry form →</a></div>
+<section id="contact" class="layer" aria-labelledby="request-title">
+<div class="wrap block intake-grid">
+<div class="intake-intro">
+<div class="kicker">Work with HexVigil</div>
+<h2 id="request-title">Request an Audit</h2>
+<p>Tell us what you’re building and when you plan to launch. A short description is enough to start.</p>
 </div>
-<dialog id="inquiry" aria-labelledby="dialogTitle"><div class="dialogtop"><strong id="dialogTitle">HexVigil</strong><a id="formExternal" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/forms/d/e/1FAIpQLSdBLe8LPXGKQRdtJoPiGQcqrYMEgFquHF0k3EUk_s_cSDlG5g/viewform" class="link">Open in new tab ↗</a><button type="button" class="btn ghost" id="exitInquiry" autofocus>Close</button></div>
-<div class="formbody"><iframe id="intakeFrame" title="Submit an audit request to HexVigil" referrerpolicy="no-referrer" allow="camera 'none'; microphone 'none'; geolocation 'none'; payment 'none'"></iframe></div></dialog>
+<div class="intake-aside">
+<h3>What happens next?</h3>
+<ol class="next-steps">
+<li><div><strong>We review your brief</strong><p>We check the contracts, network and timing, then email you with any questions.</p></div></li>
+<li><div><strong>We agree on scope</strong><p>We confirm the code version, what to include and how to arrange private access.</p></div></li>
+<li><div><strong>You get a written quote</strong><p>Review the price, schedule, report and retest terms before you commit.</p></div></li>
+</ol>
+<div class="direct"><p>Prefer to email us?</p><div class="actions mail-actions"><a class="btn primary email-cta" href="mailto:ahmadzer00k@gmail.com?subject=HexVigil%20audit%20inquiry"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email HexVigil</a><button type="button" id="copyAddress" class="btn ghost"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v1"/></svg>Copy email</button></div><p role="status" id="emailStatus"></p></div>
+</div>
+<div class="intake-main">
+<form id="brief" method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSdBLe8LPXGKQRdtJoPiGQcqrYMEgFquHF0k3EUk_s_cSDlG5g/formResponse?embedded=true" accept-charset="UTF-8" target="hexvigil-receipt" aria-label="Audit request" hidden>
+<div class="request-fields" id="request-fields">
+<div class="request-heading"><h3>Project details</h3><span>Required fields <b>*</b></span></div>
+<div class="field-pair">
+<label>Project name <b>*</b><input id="project" name="entry.1706477451" required autocomplete="organization" maxlength="100" placeholder="Protocol or company"></label>
+<label>Work email <b>*</b><input id="reply" name="emailAddress" type="email" inputmode="email" pattern="[^@ ]+@[^@ ]+[.][^@ ]+" title="Enter your full email address, such as name@example.com." required maxlength="254" autocomplete="email" placeholder="you@company.com"></label>
+</div>
+<label><span id="scopeLabel">What should we review?</span> <b>*</b>
+<textarea id="scope" name="entry.1448413073" required rows="3" maxlength="1800" placeholder="What do the contracts do? Mention key features, integrations or concerns." aria-describedby="safe-brief"></textarea></label>
+<p id="safe-brief" class="help"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>Keep private code, credentials and access links out of this form.</p>
+<div class="field-pair">
+<label>Service<select id="kind"><option>Design review</option><option selected>Smart contract audit</option><option>Fix verification</option></select></label>
+<label>Contract type<select id="protocol"><option selected>Not sure yet</option><option>ERC-20 tokens</option><option>NFT collections</option><option>Staking &amp; rewards</option><option>DeFi protocols</option><option>Custom EVM systems</option></select></label>
+</div>
+<div class="field-pair">
+<label>Target network<input id="chain" maxlength="80" placeholder="e.g. Ethereum, Base" autocomplete="off"></label>
+<label>Preferred timing<select id="timing"><option>Flexible</option><option>As soon as possible</option><option>Within 2 weeks</option><option>Within a month</option><option>In 1–3 months</option><option>Later this year</option></select></label>
+</div>
+<fieldset class="code-access"><legend>Source code</legend><div>
+<label><input type="radio" name="availability" value="Share later" checked><span>Share later</span></label>
+<label><input type="radio" name="availability" value="Private"><span>Private</span></label>
+<label><input type="radio" name="availability" value="Public"><span>Public</span></label>
+</div></fieldset>
+<div id="repository" hidden><label>Public repository URL <span class="optional">(optional)</span><input type="url" inputmode="url" id="repo" placeholder="https://…" maxlength="350" autocomplete="off" aria-describedby="link-rule" disabled></label><p id="link-rule" class="help">Public HTTPS links only. Leave out invite tokens and query strings.</p></div>
+<p class="help" id="accessHelp" aria-live="polite">You can request a quote before your code is ready.</p>
+<details class="extra-fields" id="extra">
+<summary>More details <span class="optional">(optional)</span></summary>
+<div class="field-pair"><label>Estimated scope<input id="size" maxlength="70" placeholder="e.g. 6 contracts, 2,000 lines"></label><label>Code ready or launch date<input id="deadline" maxlength="75" placeholder="e.g. Launch on 15 March"></label></div>
+<label>AI review preference<select id="ai"><option>Discuss before use</option><option>No AI tools</option></select></label>
+</details>
+<input type="hidden" id="preferences" name="entry.877759528">
+<p id="request-privacy" class="privacy-msg">HexVigil uses Google Forms to receive your request and will reply by email. <a href="privacy.html" target="_blank" rel="noopener noreferrer" class="inline">Privacy Policy ↗</a></p>
+<p id="offline" role="alert" tabindex="-1" hidden>You are offline. Reconnect to send your request. Your details are still here.</p><div class="form-buttons">
+<button type="submit" id="sendBrief" class="btn primary" aria-describedby="request-privacy">Send audit request <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button><span class="help">No payment required</span>
+</div>
+</div>
+<div id="delivery" hidden>
+<h3 tabindex="-1" id="receiptTitle">Request status</h3>
+<p role="status" id="postState">Sending your request…</p>
+<iframe id="intakeFrame" name="hexvigil-receipt" title="Response from HexVigil’s Google Form" allow="camera 'none'; microphone 'none'; geolocation 'none'; payment 'none'" referrerpolicy="no-referrer"></iframe>
+<p class="help">No confirmation? Return to your details or use the backup form.</p>
+<div class="actions"><button type="button" id="editBrief" class="btn ghost">Back to details</button><a class="link" href="https://docs.google.com/forms/d/e/1FAIpQLSdBLe8LPXGKQRdtJoPiGQcqrYMEgFquHF0k3EUk_s_cSDlG5g/viewform" target="_blank" rel="noopener noreferrer">Open backup form ↗</a></div>
+</div>
+</form>
+<noscript><div class="intake-fallback"><h3>Send your project brief</h3><p>Include your email, project name, review scope and preferred timeline. Share public information only.</p><a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdBLe8LPXGKQRdtJoPiGQcqrYMEgFquHF0k3EUk_s_cSDlG5g/viewform" rel="noreferrer">Open audit request form ↗</a></div></noscript>
+</div>
 </div></section>
 </main>
 <footer><div class="wrap foot"><a href="./" class="brand" aria-label="HexVigil home"><span class="emblem"><img src="icon.png" alt="" width="800" height="800"></span><span class="name"><img src="wordmark.png" alt="HexVigil" width="800" height="800"></span></a><span>© HexVigil</span><a href="#why-audit">Why audit?</a><a href="#why-hexvigil">Why HexVigil</a><a href="#research">Contests</a><a href="#ready">Checklist</a><a href="smart-contract-audit-cost.html">Cost guide</a><a href="privacy.html">Privacy Policy</a><a href="#contact">Request an Audit ↗</a></div></footer>
@@ -369,40 +478,91 @@ function menu(open){toggle.setAttribute('aria-expanded',String(open));$('nav').c
 toggle.onclick=()=>menu(toggle.getAttribute('aria-expanded')!=='true');
 document.addEventListener('click',event=>{if(!toggle.contains(event.target))menu(false)});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&$('nav').classList.contains('open')){menu(false);toggle.focus()}});
-const inquiry=$('inquiry'),frame=$('intakeFrame'),launcher=$('openInquiry');
-const responseURL=launcher.href;
-function prepareRequest(){
- const target=new URL(responseURL);
- const prefs=['kind','protocol','ai'].map(id=>$(id).selectedOptions[0].textContent).join(' | ');
- target.searchParams.set('usp','pp_url');
- target.searchParams.set('entry.877759528',prefs);
- launcher.href=target.href;
- $('formExternal').href=target.href;
- target.searchParams.set('embedded','true');
- return target.href;
+// Send only the fields used by the HexVigil inquiry form.
+const brief=$('brief'), result=$('delivery'), receipt=$('intakeFrame');
+let pending=false, receiptTimer;
+function availability(){return brief.querySelector('input[name="availability"]:checked').value}
+function paintAccess(){
+ const mode=availability(),pub=mode==='Public';
+ $('repo').disabled=!pub;
+ $('repository').hidden=!pub;
+ if(!pub)$('repo').setCustomValidity('');else validateRepo();
+ $('accessHelp').textContent=mode==='Private'?'We’ll agree on private access by email. No repository link is needed.':pub?'':'You can request a quote before sharing any code.';
+ $('accessHelp').hidden=pub;
 }
-$('ai').onchange=prepareRequest;
-if(typeof inquiry.showModal==='function'){
- launcher.setAttribute('aria-haspopup','dialog');
- launcher.addEventListener('click',event=>{
-  if(event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
-  const url=prepareRequest();
-  if(frame.src&&frame.src!==url&&!window.confirm('Update your preferences and reload the form? Any unsent text in the form will be cleared. Choose Cancel to reopen the existing form.')){
-    const previous=new URL(frame.src);
-    previous.searchParams.delete('embedded');
-    $('formExternal').href=previous.href;
-  }else if(frame.src!==url){frame.src=url;}
-  inquiry.showModal();
-  event.preventDefault();
- });
- $('exitInquiry').addEventListener('click',()=>inquiry.close());
- inquiry.addEventListener('close',()=>launcher.focus({preventScroll:true}));
+function scopeHint(i){
+ $('scopeLabel').textContent=['What are you designing?','What should we review?','Which fixes should we verify?'][i];
+ $('scope').placeholder=['Describe the planned features, roles and how funds should move.','What do the contracts do? Mention key features, integrations or concerns.','Summarize the earlier findings and changes, without private code.'][i];
 }
+function validateRepo(){
+ const input=$('repo');
+ input.setCustomValidity('');
+ if(input.disabled||!input.value)return;
+ try{
+  const u=new URL(input.value);
+  if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||!u.hostname.includes('.')||u.hostname.endsWith('.local')||u.hostname.endsWith('.localhost')||/^\d+(\.\d+){3}$/.test(u.hostname))throw Error();
+ }catch{input.setCustomValidity('Use a public HTTPS address without a password, query or fragment. You can also leave this blank.')}
+}
+function checkText(e){e.setCustomValidity(e.value.trim()?'':'Please enter '+(e.id==='project'?'your project name.':'a short project summary.'))}
+for(const id of ['project','scope'])$(id).addEventListener('input',e=>checkText(e.target));
+$('repo').addEventListener('input',validateRepo);
+brief.querySelectorAll('input[name="availability"]').forEach(e=>e.addEventListener('change',paintAccess));
+function collectPreferences(){
+ const values=['Service: '+$('kind').value,'Contract type: '+$('protocol').value,'Timing: '+$('timing').value,'Code: '+availability(),'AI: '+$('ai').value];
+ for(const [id,label] of [['chain','Network'],['repo','Public repository'],['size','Scope estimate'],['deadline','Date']]){
+  const e=$(id);
+  if(!e.disabled&&e.value.trim()) values.push(label+': '+e.value.trim().replace(/[|\u0000-\u001f]/g,' '));
+ }
+ return values.join(' | ');
+}
+function showResult(){
+ $('request-fields').hidden=true;
+ result.hidden=false;
+ $('receiptTitle').focus({preventScroll:true});
+ result.scrollIntoView({block:'start',behavior:'instant'});
+}
+receipt.addEventListener('load',()=>{
+ if(!pending)return;
+ clearTimeout(receiptTimer);
+ $('postState').textContent='Check the confirmation below before leaving this page.';
+ pending=false;
+});
+brief.addEventListener('submit',event=>{
+ if(pending||!result.hidden){event.preventDefault();return}
+ for(const id of ['project','scope'])checkText($(id));
+ validateRepo();
+ if(!brief.reportValidity()){event.preventDefault();return}
+ if(navigator.onLine===false){event.preventDefault();$('offline').hidden=false;$('offline').focus();return}
+ $('offline').hidden=true;
+ $('preferences').value=collectPreferences();
+ pending=true;
+ $('postState').textContent='Sending your request…';
+ $('sendBrief').disabled=true;
+ showResult();
+ receiptTimer=setTimeout(()=>{
+  if(pending)$('postState').textContent='We could not confirm delivery. Check the response below or open the backup form.';
+ },18000);
+});
+$('editBrief').onclick=()=>{
+ clearTimeout(receiptTimer);
+ pending=false;
+ result.hidden=true;
+ receipt.src='about:blank';
+ $('request-fields').hidden=false;
+ $('sendBrief').disabled=false;
+ $('project').focus({preventScroll:true});
+ brief.scrollIntoView({block:'start',behavior:'instant'});
+};
+brief.hidden=false;
+paintAccess();
+window.addEventListener('pageshow',paintAccess);
+
 const choices=[...document.querySelectorAll('[data-choice]')];
 function chooseReview(i){
  choices.forEach((b,j)=>{b.setAttribute('aria-pressed',String(i===j));$('review'+j).hidden=i!==j});
  $('kind').selectedIndex=i;
- prepareRequest();
+ scopeHint(i);
+ 
 }
 choices.forEach((btn,i)=>btn.addEventListener('click',()=>chooseReview(i)));
 $('kind').onchange=()=>chooseReview($('kind').selectedIndex);
@@ -443,13 +603,13 @@ function showContract(which){
 function selectContract(i){
  showContract(i);
  $('protocol').selectedIndex=i+1;
- prepareRequest();
+ 
 }
 contractButtons.forEach((b,i)=>b.onclick=()=>selectContract(i));
 document.querySelectorAll('[data-quote]').forEach(a=>a.addEventListener('click',()=>{
  selectContract(Number(a.dataset.quote));
 }));
-$('protocol').onchange=()=>{showContract(Math.max(0,$('protocol').selectedIndex-1));prepareRequest()};
+$('protocol').onchange=()=>{showContract(Math.max(0,$('protocol').selectedIndex-1));};
 showContract(Math.max(0,$('protocol').selectedIndex-1));
 
 // All examples remain readable without scripting.
