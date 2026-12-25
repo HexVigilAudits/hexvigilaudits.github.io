@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahmadkhan4544.github.io/sitemap.xml
+Sitemap: https://hexvigilaudits.github.io/sitemap.xml
