@@ -2,25 +2,25 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'; worker-src 'none'; frame-src 'none'; script-src 'sha256-Ocf4wBu+fmjzeIMZHk0ItGZnWQbeHaIpIrGIlL2v/eU=' 'sha256-jEQFsPIWkIymO0MDN0+aIfpip44l/w6K2KjC90JNiQM='; script-src-attr 'none'; style-src 'sha256-anqYvudGg5adTb4tx5H1lUKuoHHLZqKwScajUdAoJlc='; style-src-attr 'none'; img-src 'self'; font-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'; worker-src 'none'; frame-src https://docs.google.com/forms/; script-src 'sha256-KIPpmOHYwwXdWJEVbdMzSmfZLhREoT67oG0PgGg8ShU=' 'sha256-XMumPX8VpNi3ybGJlKFpTLU2jceNfJ5sSP0Bcc8303M='; script-src-attr 'none'; style-src 'sha256-oMfYd7XoncPYhei11EL2lWILMqF/VXpXQKjLCSDZ4tA='; style-src-attr 'none'; img-src 'self'; font-src 'self'">
 <meta name="referrer" content="no-referrer">
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Smart Contract Audits for Solidity &amp; EVM | HexVigil</title>
-<meta name="description" content="HexVigil reviews Solidity smart contracts for EVM teams. See our audit process, read a sample report and get a quote for token, NFT, staking and DeFi contracts.">
+<title>Smart Contract Security for Web3 | HexVigil</title>
+<meta name="description" content="Independent Solidity and EVM security audits for DeFi protocols, blockchain startups and Web3 applications. Read technical research and request an audit.">
 <meta name="google-site-verification" content="yHRtKmSiYyCogaHG8DH4Xoz9VVWmZ4Yf_jQgcMt1fUc" />
 <meta name="robots" content="max-image-preview:large">
 <meta name="theme-color" content="#020918">
 <link rel="icon" href="icon.png">
 <link rel="canonical" href="https://hexvigilaudits.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="HexVigil | Smart Contract Security Audits">
+<meta property="og:title" content="Smart Contract Security for Web3 | HexVigil">
 <meta property="og:description" content="Solidity code review, documented findings and fix verification for EVM teams.">
 <meta property="og:url" content="https://hexvigilaudits.github.io/">
 <meta property="og:image" content="https://hexvigilaudits.github.io/cover.jpg">
 <meta property="og:image:alt" content="HexVigil in white and electric blue with the HexVigil shield">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hexvigilaudits.github.io/#company","name":"HexVigil","url":"https://hexvigilaudits.github.io/","logo":"https://hexvigilaudits.github.io/icon.png"},{"@type":"Service","provider":{"@id":"https://hexvigilaudits.github.io/#company"},"name":"Smart contract security audits","serviceType":"Solidity and EVM security review","url":"https://hexvigilaudits.github.io/#services","description":"Scoped code review, written findings and optional verification of fixes.","@id":"https://hexvigilaudits.github.io/#audit"},{"@type":"WebSite","@id":"https://hexvigilaudits.github.io/#website","url":"https://hexvigilaudits.github.io/","name":"HexVigil","publisher":{"@id":"https://hexvigilaudits.github.io/#company"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://hexvigilaudits.github.io/#page","url":"https://hexvigilaudits.github.io/","name":"Smart Contract Audits for Solidity & EVM | HexVigil","description":"HexVigil reviews Solidity smart contracts for EVM teams. See our audit process, read a sample report and get a quote for token, NFT, staking and DeFi contracts.","isPartOf":{"@id":"https://hexvigilaudits.github.io/#website"},"mainEntity":{"@id":"https://hexvigilaudits.github.io/#audit"},"inLanguage":"en"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hexvigilaudits.github.io/#company","name":"HexVigil","url":"https://hexvigilaudits.github.io/","logo":"https://hexvigilaudits.github.io/icon.png","founder":{"@type":"Person","name":"Ahmad Ullah","jobTitle":"Founder and Smart Contract Security Researcher","url":"https://hexvigilaudits.github.io/#founder"},"description":"Independent smart contract security reviews for Solidity and EVM applications."},{"@type":"Service","provider":{"@id":"https://hexvigilaudits.github.io/#company"},"name":"Smart contract security audits","serviceType":"Solidity and EVM security review","url":"https://hexvigilaudits.github.io/#services","description":"Scoped code review, written findings and optional verification of fixes.","@id":"https://hexvigilaudits.github.io/#audit"},{"@type":"WebSite","@id":"https://hexvigilaudits.github.io/#website","url":"https://hexvigilaudits.github.io/","name":"HexVigil","publisher":{"@id":"https://hexvigilaudits.github.io/#company"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://hexvigilaudits.github.io/#page","url":"https://hexvigilaudits.github.io/","name":"Smart Contract Security for Web3 | HexVigil","description":"Independent Solidity and EVM security audits for DeFi protocols, blockchain startups and Web3 applications. Read technical research and request an audit.","isPartOf":{"@id":"https://hexvigilaudits.github.io/#website"},"mainEntity":{"@id":"https://hexvigilaudits.github.io/#audit"},"inLanguage":"en"}]}</script>
 <style>*{box-sizing:border-box}
 :root{--bg:#020918;--line:#1a2a44;--text:#f6f9ff;--soft:#abbcd4;--blue:#32aaff;--card:#08152b;color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:15px}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit;color:inherit}button,summary{cursor:pointer}button{background:none;border:0;padding:0}h1,h2,h3,p{margin:0}h1,h2,h3,.fact strong{font-family:"Segoe UI",Arial,sans-serif;letter-spacing:-.048em;line-height:1.08;font-weight:700}p{color:var(--soft)}b{font-weight:600;color:#ecf4ff}a:hover,summary:hover,.link{color:#57baff}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #86ccff;outline-offset:4px}.skip{position:absolute;top:-200px;z-index:5;background:white;color:#031427;padding:12px}.skip:focus{top:0}
@@ -130,22 +130,66 @@ nav.open{max-height:calc(100dvh - 80px);overflow-y:auto}
 @media(max-width:430px){.risk-options button{font-size:13px;gap:6px;padding:12px 9px;justify-content:center;text-align:center;min-height:46px}.risk-options svg{display:none}}
 @media(max-width:365px){.risk-panel dl{grid-template-columns:1fr;gap:6px}.risk-panel dl div,.risk-panel dl div+div{display:flex;justify-content:space-between;align-items:baseline;padding:0;border:0}}
 
+/* HexVigil publications and inquiry form */
+.hero h1{font-size:clamp(46px,5.55vw,78px);line-height:1.05}
+.hero .lead p{max-width:550px}.hero .actions{gap:12px}
+.hero .btn{padding-inline:clamp(14px,1.5vw,23px)}.hero .btn svg{width:15px}
+#security-research,#findings,#portfolio,#about{border-top:1px solid var(--line)}
+.notes-list article{display:flex;flex-direction:column;align-items:start;gap:15px}
+.notes-list small,.record-list small,.founder small{color:#67bfff}
+.notes-list h3{font-size:clamp(23px,2vw,29px);line-height:1.15;margin:0;text-wrap:balance}
+.notes-list p{margin-bottom:9px}.notes-list .link{margin-top:auto}
+.record-list{list-style:none;margin:32px 0 0;padding:0}
+.record-list li{display:flex;align-items:center;justify-content:space-between;gap:36px;border-top:1px solid #1e3554;padding:24px 0}
+.record-list li:last-child{padding-bottom:0}.record-list h3{margin:6px 0 8px}
+.record-list p{font-size:16px}.record-list .link{flex-shrink:0}
+.work-nav{margin-top:25px;display:flex;gap:18px 28px;flex-wrap:wrap}
+#portfolio{padding-bottom:36px}
+#research{border-top:0;padding-top:16px}#research h2{font-size:clamp(26px,2.5vw,35px)}
+#research .desc{font-size:16px;margin-top:13px}
+#research .contests li{padding:0;gap:0}#research .contests li:before{display:none}
+.contests li a{padding:17px 19px;display:grid;grid-template-columns:1fr 22px;align-items:center;width:100%;height:100%;border-radius:10px;gap:4px 8px}
+.contests li a:hover{background:#0a2040}.contests li a:focus-visible{outline-offset:-3px}
+.contests li a span:first-child{align-self:end}.contests li a span:nth-child(2){color:#9bbce2;font-size:13px;grid-column:1;align-self:start;font-weight:450}
+.contests li a span:last-child{color:#47b2ff;font-size:19px;grid-column:2;grid-row:1/3}
+#about p+p{margin-top:15px}
+.founder-name{display:flex;align-items:center;gap:16px;border-bottom:1px solid #294267;padding:22px 0;margin-bottom:22px}
+.initials{display:grid;place-items:center;border:1px solid #1769b8;border-radius:50%;width:60px;height:60px;flex:none;color:#83cbff;background:linear-gradient(135deg,#0d3d77,#061b3c);font:600 22px/1 Arial,sans-serif;letter-spacing:-.04em}
+.founder h3{font-size:28px;margin:0 0 4px}.founder-name p{font-size:14px}
+.intake{border:1px solid #1d3555;background:linear-gradient(125deg,#0a1c36,#061123);padding:clamp(20px,2.5vw,36px);border-radius:16px}
+.inline{color:#69bfff;text-decoration:underline;text-underline-offset:3px}
+.intake .actions{margin-top:21px}
+dialog{position:fixed;overflow:hidden;color:var(--text);background:#08152b;padding:0;border:1px solid #28476a;border-radius:15px;width:min(720px,96vw);max-width:96vw;height:min(1100px,94vh);height:min(1100px,94dvh);max-height:96dvh;margin:auto}
+dialog[open]{display:flex;flex-direction:column}body:has(dialog[open]){overflow:hidden}
+dialog::backdrop{background:rgba(0,6,17,.83)}
+.dialogtop{display:flex;gap:12px;align-items:center;padding:10px 16px;flex:none}
+.dialogtop .btn{min-height:36px;font-size:14px;padding:9px 16px}.dialogtop .link{margin-left:auto;font-size:14px}
+.formbody{flex:1;background:#f3f6ff;min-height:0}.formbody iframe{display:block;height:100%;width:100%;border:0;color-scheme:light}
+.foot{gap:18px;justify-content:flex-start}.foot a{white-space:nowrap}
+@media(min-width:741px) and (max-width:1000px){.hero .btn{padding-inline:11px;font-size:13px}.hero .btn svg{display:none}.hero .lead p{max-width:97%}}
+@media(max-width:860px){.record-list li{align-items:start;flex-direction:column;gap:12px}.hero .lead p{max-width:500px}.notes-list{grid-template-columns:1fr}}
+@media(max-width:740px){.hero h1{font-size:clamp(35px,10vw,62px)}.hero .lead p{font-size:16px}.hero .actions{gap:9px}.work-nav{gap:11px 22px}.hero .btn{font-size:14px;padding-inline:13px}.foot{gap:14px 20px}.hero .btn svg{display:none}}
+@media(max-width:540px){.hero .actions{max-width:340px;margin:auto}.hero .btn{width:100%}.hero .lead p{max-width:39ch}.hero .intro{padding-top:43px}.founder-name{gap:11px}.founder-name p{font-size:13px}.initials{width:47px;height:47px;font-size:18px}.founder h3{font-size:25px}.contests li a{padding:12px;grid-template-columns:1fr 14px;gap:6px}.contests li a span:nth-child(2){font-size:12px}.contests li a span:last-child{font-size:15px}.dialogtop{padding:10px;gap:9px}.dialogtop .link{font-size:13px}.dialogtop strong{font-size:14px}.dialogtop .btn{padding:7px 10px}.intake .btn{width:100%}dialog{height:98dvh;max-height:98dvh;width:99vw;max-width:99vw}}
+@media(max-width:350px){.dialogtop strong{display:none}.dialogtop .link{margin-left:0;margin-right:auto}}
+
+.split .dialogtop .link{margin-top:0}.intake .btn:focus-visible{outline-offset:4px}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap top">
 <a href="./" class="brand" aria-label="HexVigil home"><span class="emblem"><img src="icon.png" alt="" width="800" height="800"></span><span class="name"><img src="wordmark.png" alt="HexVigil" width="800" height="800"></span></a>
-<nav id="nav" aria-label="Primary"><a href="#why-audit">Why audit?</a><a href="#services">Services</a><a href="#process">Process</a><a href="#why-hexvigil">Why HexVigil</a><a href="#research">Contests</a><a href="#example">Report</a><a href="#faq">FAQ</a></nav>
-<a class="btn ghost" href="#contact">Get an Audit Quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+<nav id="nav" aria-label="Primary"><a href="#services">Services</a><a href="#process">Process</a><a href="#security-research">Research</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+<a class="btn ghost" href="#contact">Request an Audit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
 <button class="toggle" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap intro">
 <div class="lead"><div class="kicker">Solidity &amp; EVM security</div>
-<h1>Smart contract <br><span>security audits.</span></h1>
-<p>HexVigil audits Solidity contracts for tokens, NFTs, staking and DeFi. Our auditors combine automated scans, manual code review and testing to give your team a clear plan for fixes.</p>
-<div class="actions"><a class="btn primary" href="#contact">Get an Audit Quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="btn ghost" href="#example">Sample report <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></div>
+<h1>Smart Contract <br><span>Security for Web3</span></h1>
+<p>Independent Solidity and EVM security audits for DeFi protocols, blockchain startups and Web3 applications. We identify vulnerabilities, explain their impact and help developers implement effective fixes.</p>
+<div class="actions"><a class="btn primary" href="#contact">Request an Audit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="btn ghost" href="#security-research">View Security Research <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></div>
 </div>
 <div class="art" aria-hidden="true"><svg viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
 <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#4199ff" stroke-opacity=".11"/><circle cx="0" cy="0" r="1.8" fill="#3381cb"/></pattern>
@@ -236,27 +280,47 @@ nav.open{max-height:calc(100dvh - 80px);overflow-y:auto}
 <li><span class="mini-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="m3 12 4 0 3-8 4 16 3-8h4"/></svg></span><div><h3>Tests based on your protocol’s rules</h3><p>Tell us what must always hold, such as a fixed supply cap. When invariant testing is in scope, we check that rule across different sequences of transactions.</p></div></li>
 <li><span class="mini-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></svg></span><div><h3>Control over private code</h3><p>We agree on access before you share the repository. You decide whether we may use AI, which tool we may use and what it may see. A human auditor reviews the findings.</p></div></li>
 <li><span class="mini-icon"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8.5 14l2.5 2.5 5-5"/></svg></span><div><h3>Evidence for each fix</h3><p>Each finding explains who could be affected, why the issue matters and what to change. If you book a retest, we record the patch version and which issues remain open.</p></div></li></ul></section>
-<section class="wrap block" id="research"><div class="kicker">Audit contests</div><h2>Our researchers’ contest history</h2><p class="desc">Explore individual entries in public audit contests by closing year.</p><div class="history-bar"><div role="group" aria-label="Filter contests by closing year" class="years"><button type="button" aria-pressed="true" data-year="All">All</button><button type="button" aria-pressed="false" data-year="2026">2026</button><button type="button" aria-pressed="false" data-year="2025">2025</button><button type="button" aria-pressed="false" data-year="2024">2024</button><button type="button" aria-pressed="false" data-year="2023">2023</button></div><span role="status" id="total">21 contests</span></div><ul class="contests" role="list"><li data-closed="2026">K2</li>
-<li data-closed="2026">Monetrix</li>
-<li data-closed="2026">Chainlink Payment Abstraction V2</li>
-<li data-closed="2026">Olas</li>
-<li data-closed="2026">Rujira</li>
-<li data-closed="2025">Swafe</li>
-<li data-closed="2025">Hybra Finance</li>
-<li data-closed="2025">Monad</li>
-<li data-closed="2025">GTE Perps and Launchpad</li>
-<li data-closed="2025">GTE Spot CLOB and Router</li>
-<li data-closed="2025">Starknet Perpetual</li>
-<li data-closed="2025">Recall</li>
-<li data-closed="2025">THORWallet</li>
-<li data-closed="2025">Liquid Ron</li>
-<li data-closed="2024">Chakra</li>
-<li data-closed="2024">DYAD</li>
-<li data-closed="2024">AI Arena</li>
-<li data-closed="2024">Salty.IO</li>
-<li data-closed="2023">Revolution Protocol</li>
-<li data-closed="2023">NextGen</li>
-<li data-closed="2023">The Wildcat Protocol</li></ul></section>
+<section class="wrap block" id="security-research" aria-labelledby="notes-title">
+<div class="kicker">Engineering notes</div><div class="spread process-title"><h2 id="notes-title">Security Research</h2><a class="link" href="#findings">View verified findings ↓</a></div>
+<p class="desc">Technical notes for teams preparing a Solidity audit. Each article includes a worked example or a checklist your developers can use before review.</p>
+<div class="cards notes-list">
+<article><small>01 &nbsp; / &nbsp; Vault accounting</small><h3>What should a vault share be worth?</h3><p>Follow a deposit through a change in vault value and turn the expected payout into a testable rule.</p><a class="link" href="security-research.html#vaults">Read the vault example →</a></article>
+<article><small>02 &nbsp; / &nbsp; Upgrades</small><h3>What must survive a proxy upgrade?</h3><p>Document the balances, permissions and storage assumptions that the next version must preserve.</p><a class="link" href="security-research.html#upgrades">Read the upgrade checklist →</a></article>
+<article><small>03 &nbsp; / &nbsp; Release review</small><h3>Did you deploy the reviewed code?</h3><p>Connect an audit report to a specific build, deployment address and configuration.</p><a class="link" href="security-research.html#release">Read the release guide →</a></article>
+</div></section>
+<section class="wrap block" id="findings" aria-labelledby="verified-title"><div class="kicker">Public contest records</div>
+<h2 id="verified-title">Verified Findings</h2>
+<p class="desc">Three public submissions credited to our founder. The IDs refer to individual submissions. The project links describe their audit programs and may omit individual credits.</p>
+<ul class="record-list">
+<li><div><small>K2 &nbsp; / &nbsp; S-717</small><h3>Accounting for outstanding debt</h3><p>The submission describes how unpaid debt could leave a lending reserve with a shortfall.</p></div><a class="link" href="https://docs.k2lend.com/security-and-audits" target="_blank" rel="noopener noreferrer">K2 security ↗</a></li>
+<li><div><small>Monetrix &nbsp; / &nbsp; S-617</small><h3>Liabilities in backing calculations</h3><p>The reported calculation omitted outstanding borrowing obligations, overstating the available surplus.</p></div><a class="link" href="https://doc.monetrix.xyz/risk-and-security/audits-and-contracts" target="_blank" rel="noopener noreferrer">Monetrix audits ↗</a></li>
+<li><div><small>Rujira &nbsp; / &nbsp; S-1194</small><h3>Interest calculations</h3><p>The submission identifies an interest calculation that could apply an updated rate to the wrong period.</p></div><a class="link" href="https://rujira.network/security" target="_blank" rel="noopener noreferrer">Rujira security ↗</a></li>
+</ul></section>
+<section class="wrap block" id="portfolio" aria-labelledby="pf-title">
+<div class="kicker">Public work</div><h2 id="pf-title">Audit Portfolio</h2>
+<p class="desc">Explore the team’s individual contest contributions and a sample report. A contest entry does not imply that the project hired or endorsed HexVigil.</p>
+<div class="work-nav"><a class="link" href="#research">Browse contests ↓</a><a class="link" href="#example">Sample escrow report ↓</a><a class="link" href="#findings">Public findings ↑</a></div></section>
+<section class="wrap block" id="research"><h2>Contest directory</h2><p class="desc">Filter by closing year. Each link goes to a project’s own pages or repository. The label tells you what is available. These pages do not always list individual contest results.</p><div class="history-bar"><div role="group" aria-label="Filter contests by closing year" class="years"><button type="button" aria-pressed="true" data-year="All">All</button><button type="button" aria-pressed="false" data-year="2026">2026</button><button type="button" aria-pressed="false" data-year="2025">2025</button><button type="button" aria-pressed="false" data-year="2024">2024</button><button type="button" aria-pressed="false" data-year="2023">2023</button></div><span role="status" id="total">21 contests</span></div><ul class="contests" role="list"><li data-closed="2026"><a href="https://docs.k2lend.com/security-and-audits" rel="noopener noreferrer" target="_blank"><span>K2</span><span>Security &amp; audits</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2026"><a href="https://doc.monetrix.xyz/risk-and-security/audits-and-contracts" rel="noopener noreferrer" target="_blank"><span>Monetrix</span><span>Audit disclosures</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2026"><a href="https://chain.link/security" rel="noopener noreferrer" target="_blank"><span>Chainlink Payment Abstraction V2</span><span>Security &amp; bounty</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2026"><a href="https://stack.olas.network/protocol/" rel="noopener noreferrer" target="_blank"><span>Olas</span><span>Protocol documentation</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2026"><a href="https://rujira.network/security" rel="noopener noreferrer" target="_blank"><span>Rujira</span><span>Security overview</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2025"><a href="https://www.swafe.io/" rel="noopener noreferrer" target="_blank"><span>Swafe</span><span>Project website</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2025"><a href="https://hybra-foundation.gitbook.io/hybra-foundation/security/contracts" rel="noopener noreferrer" target="_blank"><span>Hybra Finance</span><span>Contract registry</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2025"><a href="https://github.com/category-labs/monad-audits" rel="noopener noreferrer" target="_blank"><span>Monad</span><span>Audit archive</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2025"><a href="https://docs.gte.xyz/safety" rel="noopener noreferrer" target="_blank"><span>GTE Perps and Launchpad</span><span>Safety documentation</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2025"><a href="https://docs.gte.xyz/markets-and-venues" rel="noopener noreferrer" target="_blank"><span>GTE Spot CLOB and Router</span><span>Markets documentation</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2025"><a href="https://github.com/starkware-libs/starknet-perpetual" rel="noopener noreferrer" target="_blank"><span>Starknet Perpetual</span><span>Project repository</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2025"><a href="https://github.com/recallnet/ipc" rel="noopener noreferrer" target="_blank"><span>Recall</span><span>Project repository</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2025"><a href="https://www.thorwallet.org/help/is-thorwallet-safe" rel="noopener noreferrer" target="_blank"><span>THORWallet</span><span>Security overview</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2025"><a href="https://github.com/OwlOfMoistness/liquid_ron" rel="noopener noreferrer" target="_blank"><span>Liquid Ron</span><span>Project repository</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2024"><a href="https://chakrachain.io/home" rel="noopener noreferrer" target="_blank"><span>Chakra</span><span>Project website</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2024"><a href="https://github.com/DyadStablecoin/audits" rel="noopener noreferrer" target="_blank"><span>DYAD</span><span>Audit archive</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2024"><a href="https://www.aiarena.io/tokenomics" rel="noopener noreferrer" target="_blank"><span>AI Arena</span><span>Token documentation</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2024"><a href="https://x.com/salty_io" rel="noopener noreferrer" target="_blank"><span>Salty.IO</span><span>Project on X</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2023"><a href="https://github.com/collectivexyz/revolution-protocol" rel="noopener noreferrer" target="_blank"><span>Revolution Protocol</span><span>Project repository</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2023"><a href="https://seize-io.gitbook.io/nextgen" rel="noopener noreferrer" target="_blank"><span>NextGen</span><span>Project documentation</span><span aria-hidden="true">↗</span></a></li>
+<li data-closed="2023"><a href="https://docs.wildcat.finance/security-measures/code-security-reviews" rel="noopener noreferrer" target="_blank"><span>The Wildcat Protocol</span><span>Security reviews</span><span aria-hidden="true">↗</span></a></li></ul></section>
 
 <section id="example" class="block wrap split"><div><div class="kicker">Sample review</div><h2>What if the escrow judge goes offline?</h2>
 <p>See how we document a design issue, explain its impact and define what to check after a fix. The report uses a fictional escrow payment.</p><div class="actions reportlinks"><a class="btn primary" download href="HexVigil-Sample-Review.pdf">Sample report · PDF ↓</a><a class="link" href="escrow.html">Try the demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></div>
@@ -265,6 +329,17 @@ nav.open{max-height:calc(100dvh - 80px);overflow-y:auto}
 <div class="breakdown"><div>Maker · 700</div><div>Buyer · 300</div></div>
 <p><b>Impact</b> &nbsp; Without a ruling, both balances remain locked.</p><p><b>Recommendation</b> &nbsp; Define a deadline and a fallback process before accepting deposits.</p>
 </article></section>
+<section class="wrap block split" id="about" aria-labelledby="about-title">
+<div><div class="kicker">Our mission</div><h2 id="about-title">About HexVigil</h2>
+<p>HexVigil is an independent smart contract security team. We work remotely with Web3 developers building on Ethereum and other EVM networks.</p>
+<p>Our mission is to help teams make informed release decisions. We trace how a contract handles funds and permissions, explain the consequences of each finding and help engineers check their fixes.</p>
+<div class="actions reportlinks"><a class="link" href="#why-hexvigil">Why choose HexVigil? ↑</a><a class="link" href="#process">Our process ↑</a></div></div>
+<article class="founder" id="founder"><small>Meet the Founder</small>
+<div class="founder-name"><span class="initials" aria-hidden="true">AU</span><div><h3>Ahmad Ullah</h3><p>Founder &amp; Smart Contract Security Researcher</p></div></div>
+<p>Ahmad founded HexVigil to bring independent security review into the development process. His work focuses on EVM contracts, including the rules that govern deposits, withdrawals and administrative access.</p>
+<p>His public contest research includes contributions to K2, Monetrix and Rujira. Read the finding summaries and visit the projects’ own security pages.</p>
+<a class="link" href="#findings">View verified findings ↑</a></article>
+</section>
 <section id="ready" class="wrap block split"><div><div class="kicker">Audit preparation</div><h2>What to have ready</h2><p>Use this checklist to plan a code review. You can request a quote at any stage.</p><p class="note">Your selections stay on this page and reset when you reload it.</p></div><div class="checklist"><div class="spread"><b id="progressText" role="status">0 of 4 ready</b><button type="button" id="resetList">Reset</button></div><progress id="prepared" max="4" value="0" aria-label="Audit preparation"></progress><label><input type="checkbox"><span>A list of contracts and the version to review</span></label><label><input type="checkbox"><span>A short description of roles, assets and permissions</span></label><label><input type="checkbox"><span>Build instructions and a working test suite</span></label><label><input type="checkbox"><span>A target date and any planned code changes</span></label></div></section>
 <section class="wrap block split" id="faq"><div><div class="kicker">FAQ</div><h2>Before you book</h2></div>
 <div class="answers">
@@ -274,43 +349,60 @@ nav.open{max-height:calc(100dvh - 80px);overflow-y:auto}
 <details><summary>What happens after the report?</summary><p>Your team decides which changes to make. If we agreed on a retest, send the patch and its revision so we can document which findings have been addressed.</p></details>
 <details><summary>Does an audit guarantee safety?</summary><p>No. Findings apply to a specific version and scope. Changes to code, dependencies or deployment settings can introduce new risks.</p></details>
 </div></section>
-<section id="contact" class="layer"><div class="wrap block split"><div><div class="kicker">Work with HexVigil</div><h2>Get an Audit Quote</h2><p>Tell us what your contracts do and when you plan to launch. We confirm the price and timeline after reviewing the scope.</p><ul class="quote-next"><li>Agree on the code version and review boundaries.</li><li>Get a written quote, timeline and retest terms.</li><li>Arrange private access before sharing restricted code.</li></ul><div class="actions mail-actions"><a class="btn primary email-cta" href="mailto:ahmadzer00k@gmail.com?subject=HexVigil%20audit%20inquiry"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email HexVigil</a><button type="button" id="copyAddress" class="btn ghost"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v1"/></svg>Copy email</button></div><p role="status" id="emailStatus"></p><p class="note">Your email app opens a draft. You decide when to send it.</p></div><form id="brief" autocomplete="off"><p class="hint">This form prepares an email draft. Please leave private code, credentials and access links out of your message.</p><label>Type of review<select id="kind"><option>Design review</option><option selected>Smart contract audit</option><option>Fix verification</option></select></label><label>Contract type<select id="protocol"><option selected>To be confirmed</option><option>ERC-20 tokens</option><option>NFT collections</option><option>Staking & rewards</option><option>DeFi protocols</option><option>Custom EVM systems</option></select></label><div class="pair"><label>Project name<input id="project" placeholder="Your protocol" maxlength="70" required></label><label>Target chain<input id="chain" placeholder="e.g. Ethereum" maxlength="60"></label></div>
-<label>Review scope<textarea id="scope" rows="3" maxlength="450" placeholder="Describe the contracts, key features and any public source link" required></textarea></label>
-<label>Preferred timeline<input id="window" placeholder="e.g. Four weeks before launch" maxlength="80"></label>
-<label>AI review preference<select id="ai"><option>Discuss before use</option><option>No AI tools</option></select></label><p class="note">No source code upload is required for a quote. We never ask for wallet keys or seed phrases.</p>
-<div class="actions"><button class="btn primary" type="submit">Open email draft <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></button><button class="btn ghost" type="button" id="copy">Copy brief</button></div>
-<div role="status" id="feedback"></div><textarea id="fallback" aria-label="Your prepared brief" readonly hidden rows="6"></textarea>
-</form></div></section>
+<section id="contact" class="layer"><div class="wrap block split"><div><div class="kicker">Work with HexVigil</div><h2>Request an Audit</h2><p>Tell us about your project. We review the scope before we confirm the price and timeline.</p>
+<ul class="quote-next"><li>Choose your review preferences.</li><li>Enter your email and a short brief in the form.</li><li>Submit your request here and look for the confirmation.</li></ul>
+<p class="note">Prefer email? Contact us directly instead.</p><div class="actions mail-actions"><a class="btn primary email-cta" href="mailto:ahmadzer00k@gmail.com?subject=HexVigil%20audit%20inquiry"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email HexVigil</a><button type="button" id="copyAddress" class="btn ghost"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v1"/></svg>Copy email</button></div><p role="status" id="emailStatus"></p></div><div id="brief" class="intake"><h3>Review preferences</h3><p class="hint">Your selections carry over to the inquiry form.</p>
+<label>Type of review<select id="kind"><option>Design review</option><option selected>Smart contract audit</option><option>Fix verification</option></select></label>
+<label>Contract type<select id="protocol"><option selected>To be confirmed</option><option>ERC-20 tokens</option><option>NFT collections</option><option>Staking &amp; rewards</option><option>DeFi protocols</option><option>Custom EVM systems</option></select></label>
+<label>AI review preference<select id="ai"><option>Discuss before use</option><option>No AI tools</option></select></label>
+<p class="note">The form opens here using Google Forms. Share public information only. Leave out private source code, keys and access links. <a class="inline" href="privacy.html">Privacy Policy</a></p>
+<div class="actions"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdBLe8LPXGKQRdtJoPiGQcqrYMEgFquHF0k3EUk_s_cSDlG5g/viewform" class="btn primary" id="openInquiry" target="_blank" rel="noopener noreferrer">Continue to inquiry form →</a></div>
+</div>
+<dialog id="inquiry" aria-labelledby="dialogTitle"><div class="dialogtop"><strong id="dialogTitle">HexVigil</strong><a id="formExternal" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/forms/d/e/1FAIpQLSdBLe8LPXGKQRdtJoPiGQcqrYMEgFquHF0k3EUk_s_cSDlG5g/viewform" class="link">Open in new tab ↗</a><button type="button" class="btn ghost" id="exitInquiry" autofocus>Close</button></div>
+<div class="formbody"><iframe id="intakeFrame" title="Submit an audit request to HexVigil" referrerpolicy="no-referrer" allow="camera 'none'; microphone 'none'; geolocation 'none'; payment 'none'"></iframe></div></dialog>
+</div></section>
 </main>
-<footer><div class="wrap foot"><a href="./" class="brand" aria-label="HexVigil home"><span class="emblem"><img src="icon.png" alt="" width="800" height="800"></span><span class="name"><img src="wordmark.png" alt="HexVigil" width="800" height="800"></span></a><span>© HexVigil</span><a href="#why-audit">Why audit?</a><a href="#why-hexvigil">Why HexVigil</a><a href="#process">Process</a><a href="#ready">Checklist</a><a href="#example">Sample report</a><a href="smart-contract-audit-cost.html">Cost guide</a><a href="#contact">Get an Audit Quote ↗</a></div></footer>
+<footer><div class="wrap foot"><a href="./" class="brand" aria-label="HexVigil home"><span class="emblem"><img src="icon.png" alt="" width="800" height="800"></span><span class="name"><img src="wordmark.png" alt="HexVigil" width="800" height="800"></span></a><span>© HexVigil</span><a href="#why-audit">Why audit?</a><a href="#why-hexvigil">Why HexVigil</a><a href="#research">Contests</a><a href="#ready">Checklist</a><a href="smart-contract-audit-cost.html">Cost guide</a><a href="privacy.html">Privacy Policy</a><a href="#contact">Request an Audit ↗</a></div></footer>
 <script>const $=id=>document.getElementById(id);
 const toggle=document.querySelector('.toggle');
 function menu(open){toggle.setAttribute('aria-expanded',String(open));$('nav').classList.toggle('open',open)}
 toggle.onclick=()=>menu(toggle.getAttribute('aria-expanded')!=='true');
 document.addEventListener('click',event=>{if(!toggle.contains(event.target))menu(false)});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&$('nav').classList.contains('open')){menu(false);toggle.focus()}});
-const field=id=>$(id).value.trim().replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g,' ')||'To be confirmed';
-const brief=()=>['Hello HexVigil,','','Please send an audit scope and quote for the following project.','','Review: '+field('kind'),'Contract type: '+field('protocol'),'AI review: '+field('ai'),'Project: '+field('project'),'Chain: '+field('chain'),'Review scope: '+field('scope'),'Timeline: '+field('window')].join('\n');
-const feedback=(text,fallback=false)=>{$('feedback').textContent=text;$('fallback').hidden=!fallback;if(fallback){$('fallback').value=brief();$('fallback').focus();$('fallback').select()}};
-$('brief').addEventListener('input',()=>feedback(''));
-$('brief').onsubmit=event=>{
- event.preventDefault();
- const subject=encodeURIComponent('HexVigil audit quote — '+field('kind'));
- feedback('If no draft opens, copy the brief into a new message, then use Copy email for the recipient.');
- const draft='mailto:'+recipient+'?subject='+subject+'&body='+encodeURIComponent(brief());
- if(draft.length>1900){feedback('This brief may be too long for your email app. Copy it below, then select Email HexVigil.',true);return}
- location.href=draft;
-};
-$('copy').onclick=async()=>{
- if(!$('brief').reportValidity())return;
- try{await navigator.clipboard.writeText(brief());feedback('Brief copied. Select Email HexVigil and paste your brief into the draft.')}
- catch{feedback('Select and copy your brief below.',true)}
-};
+const inquiry=$('inquiry'),frame=$('intakeFrame'),launcher=$('openInquiry');
+const responseURL=launcher.href;
+function prepareRequest(){
+ const target=new URL(responseURL);
+ const prefs=['kind','protocol','ai'].map(id=>$(id).selectedOptions[0].textContent).join(' | ');
+ target.searchParams.set('usp','pp_url');
+ target.searchParams.set('entry.877759528',prefs);
+ launcher.href=target.href;
+ $('formExternal').href=target.href;
+ target.searchParams.set('embedded','true');
+ return target.href;
+}
+$('ai').onchange=prepareRequest;
+if(typeof inquiry.showModal==='function'){
+ launcher.setAttribute('aria-haspopup','dialog');
+ launcher.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
+  const url=prepareRequest();
+  if(frame.src&&frame.src!==url&&!window.confirm('Update your preferences and reload the form? Any unsent text in the form will be cleared. Choose Cancel to reopen the existing form.')){
+    const previous=new URL(frame.src);
+    previous.searchParams.delete('embedded');
+    $('formExternal').href=previous.href;
+  }else if(frame.src!==url){frame.src=url;}
+  inquiry.showModal();
+  event.preventDefault();
+ });
+ $('exitInquiry').addEventListener('click',()=>inquiry.close());
+ inquiry.addEventListener('close',()=>launcher.focus({preventScroll:true}));
+}
 const choices=[...document.querySelectorAll('[data-choice]')];
 function chooseReview(i){
  choices.forEach((b,j)=>{b.setAttribute('aria-pressed',String(i===j));$('review'+j).hidden=i!==j});
  $('kind').selectedIndex=i;
- feedback('');
+ prepareRequest();
 }
 choices.forEach((btn,i)=>btn.addEventListener('click',()=>chooseReview(i)));
 $('kind').onchange=()=>chooseReview($('kind').selectedIndex);
@@ -351,13 +443,13 @@ function showContract(which){
 function selectContract(i){
  showContract(i);
  $('protocol').selectedIndex=i+1;
- feedback('');
+ prepareRequest();
 }
 contractButtons.forEach((b,i)=>b.onclick=()=>selectContract(i));
 document.querySelectorAll('[data-quote]').forEach(a=>a.addEventListener('click',()=>{
  selectContract(Number(a.dataset.quote));
 }));
-$('protocol').onchange=()=>{showContract(Math.max(0,$('protocol').selectedIndex-1));feedback('')};
+$('protocol').onchange=()=>{showContract(Math.max(0,$('protocol').selectedIndex-1));prepareRequest()};
 showContract(Math.max(0,$('protocol').selectedIndex-1));
 
 // All examples remain readable without scripting.
